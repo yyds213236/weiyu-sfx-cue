@@ -1,0 +1,5559 @@
+{
+ "version": 1,
+ "categories": {
+  "whoosh": {
+   "zh": "转场气流",
+   "target_peak_db": -12
+  },
+  "click": {
+   "zh": "点击开关旋钮",
+   "target_peak_db": -13
+  },
+  "paper": {
+   "zh": "纸张翻页",
+   "target_peak_db": -11
+  },
+  "camera": {
+   "zh": "快门与胶片机",
+   "target_peak_db": -12
+  },
+  "ui": {
+   "zh": "界面提示",
+   "target_peak_db": -13
+  },
+  "hit": {
+   "zh": "强调重音",
+   "target_peak_db": -9
+  },
+  "motion": {
+   "zh": "镜头动作",
+   "target_peak_db": -17
+  },
+  "mech": {
+   "zh": "机械打字书写",
+   "target_peak_db": -14
+  },
+  "money": {
+   "zh": "钱",
+   "target_peak_db": -11
+  },
+  "comic": {
+   "zh": "综艺搞笑",
+   "target_peak_db": -11
+  },
+  "texture": {
+   "zh": "质感底噪",
+   "target_peak_db": -22
+  },
+  "ambience": {
+   "zh": "环境声",
+   "target_peak_db": -22
+  }
+ },
+ "sounds": [
+  {
+   "id": "whoosh/anim-trans",
+   "zh": "动画转场",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "章节卡出现",
+   "pack": "hq",
+   "file": "sounds/whoosh/anim-trans.wav",
+   "dur": 0.708,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 0.63,
+     "lead": 0.221,
+     "peak_db": -9.9,
+     "gain": 0.785
+    }
+   ],
+   "source_name": "动画转场.wav",
+   "spectral_centroid_hz": 518,
+   "decay_s": 0.2
+  },
+  {
+   "id": "whoosh/blow-fast",
+   "zh": "快吹",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "圆窗/画中画进出、小位移",
+   "pack": "hq",
+   "file": "sounds/whoosh/blow-fast.wav",
+   "dur": 0.679,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.05,
+     "to": 0.635,
+     "lead": 0.276,
+     "peak_db": -5.4,
+     "gain": 0.466
+    }
+   ],
+   "source_name": "快吹.wav",
+   "spectral_centroid_hz": 1889,
+   "decay_s": 0.15
+  },
+  {
+   "id": "whoosh/deep-whoosh",
+   "zh": "深沉呼啸转场",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "章节大转场、推镜",
+   "pack": "hq",
+   "file": "sounds/whoosh/deep-whoosh.wav",
+   "dur": 1.905,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.02,
+     "to": 1.55,
+     "lead": 0.125,
+     "peak_db": 0.9,
+     "gain": 0.225
+    }
+   ],
+   "source_name": "SFX019_深沉呼啸转场_Deep_Whoosh.wav",
+   "spectral_centroid_hz": 188,
+   "decay_s": 0.38
+  },
+  {
+   "id": "whoosh/hu-once",
+   "zh": "一次呼",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "人物缩放、形态切换",
+   "pack": "hq",
+   "file": "sounds/whoosh/hu-once.wav",
+   "dur": 1.5,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.095,
+     "to": 1.085,
+     "lead": 0.314,
+     "peak_db": -11.8,
+     "gain": 0.98
+    }
+   ],
+   "source_name": "一次呼.wav",
+   "spectral_centroid_hz": 859,
+   "decay_s": 0.35
+  },
+  {
+   "id": "whoosh/huhuhu",
+   "zh": "呼呼呼",
+   "cat": "whoosh",
+   "mode": "takes",
+   "use": "连续甩动、快速切换",
+   "pack": "zimu",
+   "file": "sounds/whoosh/huhuhu.mp3",
+   "dur": 17.763,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.49,
+     "to": 0.97,
+     "lead": 0.182,
+     "peak_db": -0.8,
+     "gain": 0.276
+    },
+    {
+     "from": 1.91,
+     "to": 2.58,
+     "lead": 0.211,
+     "peak_db": -0.5,
+     "gain": 0.266
+    },
+    {
+     "from": 3.675,
+     "to": 4.95,
+     "lead": 0.635,
+     "peak_db": -1.7,
+     "gain": 0.305
+    },
+    {
+     "from": 6.805,
+     "to": 8.855,
+     "lead": 1.188,
+     "peak_db": -1.6,
+     "gain": 0.301
+    },
+    {
+     "from": 11.94,
+     "to": 14.81,
+     "lead": 1.43,
+     "peak_db": -3.7,
+     "gain": 0.385
+    }
+   ],
+   "source_name": "呼呼呼.mp3",
+   "spectral_centroid_hz": 3583,
+   "decay_s": 0.14
+  },
+  {
+   "id": "whoosh/retro-01",
+   "zh": "复古 Woosh 1",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-01.wav",
+   "dur": 1.76,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.76,
+     "lead": 0.978,
+     "peak_db": -19.3,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh01.wav",
+   "spectral_centroid_hz": 3123,
+   "decay_s": 0.05
+  },
+  {
+   "id": "whoosh/retro-02",
+   "zh": "复古 Woosh 2",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-02.wav",
+   "dur": 1.92,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 1.84,
+     "lead": 0.505,
+     "peak_db": -19.6,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh02.wav",
+   "spectral_centroid_hz": 3331,
+   "decay_s": 1.07
+  },
+  {
+   "id": "whoosh/retro-03",
+   "zh": "复古 Woosh 3",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-03.wav",
+   "dur": 1.36,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 1.36,
+     "lead": 1.14,
+     "peak_db": -16.3,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh03.wav",
+   "spectral_centroid_hz": 3161,
+   "decay_s": 0.1
+  },
+  {
+   "id": "whoosh/retro-04",
+   "zh": "复古 Woosh 4",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-04.wav",
+   "dur": 1.48,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.48,
+     "lead": 0.263,
+     "peak_db": -19.0,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/ Woosh04.wav",
+   "spectral_centroid_hz": 3483,
+   "decay_s": 0.78
+  },
+  {
+   "id": "whoosh/retro-05",
+   "zh": "复古 Woosh 5",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-05.wav",
+   "dur": 1.6,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.575,
+     "lead": 0.296,
+     "peak_db": -13.2,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh05.wav",
+   "spectral_centroid_hz": 3084,
+   "decay_s": 0.47
+  },
+  {
+   "id": "whoosh/retro-06",
+   "zh": "复古 Woosh 6",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-06.wav",
+   "dur": 0.92,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.92,
+     "lead": 0.469,
+     "peak_db": -14.0,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh06.wav",
+   "spectral_centroid_hz": 2883,
+   "decay_s": 0.18
+  },
+  {
+   "id": "whoosh/retro-07",
+   "zh": "复古 Woosh 7",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-07.wav",
+   "dur": 1.0,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.8,
+     "lead": 0.27,
+     "peak_db": -11.5,
+     "gain": 0.946
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh07.wav",
+   "spectral_centroid_hz": 2647,
+   "decay_s": 0.19
+  },
+  {
+   "id": "whoosh/retro-08",
+   "zh": "复古 Woosh 8",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-08.wav",
+   "dur": 1.08,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.08,
+     "lead": 0.265,
+     "peak_db": -19.0,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh08.wav",
+   "spectral_centroid_hz": 3523,
+   "decay_s": 0.46
+  },
+  {
+   "id": "whoosh/retro-09",
+   "zh": "复古 Woosh 9",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-09.wav",
+   "dur": 0.917,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.917,
+     "lead": 0.473,
+     "peak_db": -13.6,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh09.wav",
+   "spectral_centroid_hz": 1322,
+   "decay_s": 0.16
+  },
+  {
+   "id": "whoosh/retro-10",
+   "zh": "复古 Woosh 10",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-10.wav",
+   "dur": 1.292,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.26,
+     "lead": 0.412,
+     "peak_db": -6.6,
+     "gain": 0.535
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh10.wav",
+   "spectral_centroid_hz": 1815,
+   "decay_s": 0.06
+  },
+  {
+   "id": "whoosh/retro-11",
+   "zh": "复古 Woosh 11",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-11.wav",
+   "dur": 1.292,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.075,
+     "lead": 0.488,
+     "peak_db": -14.5,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh11.wav",
+   "spectral_centroid_hz": 3987,
+   "decay_s": 0.15
+  },
+  {
+   "id": "whoosh/retro-12",
+   "zh": "复古 Woosh 12",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-12.wav",
+   "dur": 0.917,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.895,
+     "lead": 0.427,
+     "peak_db": -19.7,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh12.wav",
+   "spectral_centroid_hz": 3546,
+   "decay_s": 0.16
+  },
+  {
+   "id": "whoosh/retro-13",
+   "zh": "复古 Woosh 13",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-13.wav",
+   "dur": 1.083,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.083,
+     "lead": 0.708,
+     "peak_db": -16.8,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh13.wav",
+   "spectral_centroid_hz": 4408,
+   "decay_s": 0.21
+  },
+  {
+   "id": "whoosh/retro-14",
+   "zh": "复古 Woosh 14",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-14.wav",
+   "dur": 0.667,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.667,
+     "lead": 0.338,
+     "peak_db": -17.1,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh14.wav",
+   "spectral_centroid_hz": 3023,
+   "decay_s": 0.19
+  },
+  {
+   "id": "whoosh/retro-15",
+   "zh": "复古 Woosh 15",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-15.wav",
+   "dur": 1.875,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.705,
+     "lead": 0.983,
+     "peak_db": -14.1,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh15.wav",
+   "spectral_centroid_hz": 3247,
+   "decay_s": 0.29
+  },
+  {
+   "id": "whoosh/retro-16",
+   "zh": "复古 Woosh 16",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-16.wav",
+   "dur": 0.958,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.925,
+     "lead": 0.583,
+     "peak_db": -6.1,
+     "gain": 0.506
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh16.wav",
+   "spectral_centroid_hz": 2256,
+   "decay_s": 0.2
+  },
+  {
+   "id": "whoosh/retro-17",
+   "zh": "复古 Woosh 17",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-17.wav",
+   "dur": 1.458,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.165,
+     "lead": 0.645,
+     "peak_db": -17.1,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh17.wav",
+   "spectral_centroid_hz": 3571,
+   "decay_s": 0.35
+  },
+  {
+   "id": "whoosh/retro-18",
+   "zh": "复古 Woosh 18",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-18.wav",
+   "dur": 0.875,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.725,
+     "lead": 0.487,
+     "peak_db": -10.0,
+     "gain": 0.797
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh18.wav",
+   "spectral_centroid_hz": 2154,
+   "decay_s": 0.12
+  },
+  {
+   "id": "whoosh/retro-19",
+   "zh": "复古 Woosh 19",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-19.wav",
+   "dur": 1.167,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.12,
+     "lead": 0.484,
+     "peak_db": -17.0,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh19.wav",
+   "spectral_centroid_hz": 2314,
+   "decay_s": 0.43
+  },
+  {
+   "id": "whoosh/retro-20",
+   "zh": "复古 Woosh 20",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-20.wav",
+   "dur": 1.375,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.375,
+     "lead": 0.945,
+     "peak_db": -11.1,
+     "gain": 0.899
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh20.wav",
+   "spectral_centroid_hz": 1961,
+   "decay_s": 0.18
+  },
+  {
+   "id": "whoosh/retro-21",
+   "zh": "复古 Woosh 21",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-21.wav",
+   "dur": 1.75,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.125,
+     "lead": 0.36,
+     "peak_db": -9.5,
+     "gain": 0.754
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh21.wav",
+   "spectral_centroid_hz": 1720,
+   "decay_s": 0.5
+  },
+  {
+   "id": "whoosh/retro-22",
+   "zh": "复古 Woosh 22",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-22.wav",
+   "dur": 2.042,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0.01,
+     "to": 1.83,
+     "lead": 1.268,
+     "peak_db": -7.1,
+     "gain": 0.571
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh22.wav",
+   "spectral_centroid_hz": 2468,
+   "decay_s": 0.4
+  },
+  {
+   "id": "whoosh/retro-23",
+   "zh": "复古 Woosh 23",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "复古转场、甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-23.wav",
+   "dur": 1.458,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.05,
+     "lead": 0.551,
+     "peak_db": -13.1,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/Woosh23.wav",
+   "spectral_centroid_hz": 2178,
+   "decay_s": 0.26
+  },
+  {
+   "id": "whoosh/retro-big-01",
+   "zh": "复古 BigWoosh 1",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "章节大转场",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-big-01.wav",
+   "dur": 1.333,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.12,
+     "to": 1.28,
+     "lead": 0.997,
+     "peak_db": -3.9,
+     "gain": 0.395
+    }
+   ],
+   "source_name": "Woosh Sounds/BigWoosh01.wav",
+   "spectral_centroid_hz": 6305,
+   "decay_s": 0.03
+  },
+  {
+   "id": "whoosh/retro-big-02",
+   "zh": "复古 BigWoosh 2",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "章节大转场",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-big-02.wav",
+   "dur": 0.75,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.75,
+     "lead": 0.509,
+     "peak_db": -11.8,
+     "gain": 0.978
+    }
+   ],
+   "source_name": "Woosh Sounds/BigWoosh02.wav",
+   "spectral_centroid_hz": 6422,
+   "decay_s": 0.08
+  },
+  {
+   "id": "whoosh/retro-big-03",
+   "zh": "复古 BigWoosh 3",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "章节大转场",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-big-03.wav",
+   "dur": 1.042,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.08,
+     "to": 1.042,
+     "lead": 0.838,
+     "peak_db": -3.1,
+     "gain": 0.36
+    }
+   ],
+   "source_name": "Woosh Sounds/BigWoosh03.wav",
+   "spectral_centroid_hz": 5482,
+   "decay_s": 0.04
+  },
+  {
+   "id": "whoosh/retro-bump-01",
+   "zh": "复古 BumpWoosh 1",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "转场带一下落点",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-bump-01.wav",
+   "dur": 1.25,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.795,
+     "lead": 0.089,
+     "peak_db": 3.0,
+     "gain": 0.178
+    }
+   ],
+   "source_name": "Woosh Sounds/BumpWoosh01.wav",
+   "spectral_centroid_hz": 2188,
+   "decay_s": 0.09
+  },
+  {
+   "id": "whoosh/retro-bump-02",
+   "zh": "复古 BumpWoosh 2",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "转场带一下落点",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-bump-02.wav",
+   "dur": 1.708,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.5,
+     "lead": 0.086,
+     "peak_db": -1.1,
+     "gain": 0.287
+    }
+   ],
+   "source_name": "Woosh Sounds/BumpWoosh02.wav",
+   "spectral_centroid_hz": 4440,
+   "decay_s": 0.28
+  },
+  {
+   "id": "whoosh/retro-deep-01",
+   "zh": "复古深沉 Woosh 1",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "章节大转场、推镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-deep-01.wav",
+   "dur": 2.417,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.7,
+     "lead": 0.189,
+     "peak_db": -10.6,
+     "gain": 0.851
+    }
+   ],
+   "source_name": "Woosh Sounds/Wooshdeep.wav",
+   "spectral_centroid_hz": 2452,
+   "decay_s": 0.99
+  },
+  {
+   "id": "whoosh/retro-deep-02",
+   "zh": "复古深沉 Woosh 2",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "章节大转场、推镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-deep-02.wav",
+   "dur": 2.042,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.805,
+     "lead": 0.22,
+     "peak_db": -9.7,
+     "gain": 0.769
+    }
+   ],
+   "source_name": "Woosh Sounds/WooshDeep2.wav",
+   "spectral_centroid_hz": 4482,
+   "decay_s": 0.56
+  },
+  {
+   "id": "whoosh/retro-deep-03",
+   "zh": "复古深沉 Woosh 3",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "章节大转场、推镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-deep-03.wav",
+   "dur": 2.833,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 2.66,
+     "lead": 0.213,
+     "peak_db": -13.0,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/WooshDeep3.wav",
+   "spectral_centroid_hz": 5465,
+   "decay_s": 0.67
+  },
+  {
+   "id": "whoosh/retro-double",
+   "zh": "复古双段 Woosh",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "来回两下的甩镜",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-double.wav",
+   "dur": 1.36,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.195,
+     "lead": 0.558,
+     "peak_db": -12.3,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/DBLWoosh.wav",
+   "spectral_centroid_hz": 2801,
+   "decay_s": 0.4
+  },
+  {
+   "id": "whoosh/retro-fast",
+   "zh": "复古快 Woosh",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "快速小位移",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-fast.wav",
+   "dur": 0.542,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.52,
+     "lead": 0.189,
+     "peak_db": -6.3,
+     "gain": 0.519
+    }
+   ],
+   "source_name": "Woosh Sounds/WooshFast.wav",
+   "spectral_centroid_hz": 1593,
+   "decay_s": 0.16
+  },
+  {
+   "id": "whoosh/retro-rumble",
+   "zh": "复古低频 Woosh",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "沉重的大转场",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-rumble.wav",
+   "dur": 1.292,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.292,
+     "lead": 0.847,
+     "peak_db": -16.2,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/RumbleWoosh.wav",
+   "spectral_centroid_hz": 1442,
+   "decay_s": 0.64
+  },
+  {
+   "id": "whoosh/retro-soft-01",
+   "zh": "复古 SoftWoosh 1",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "轻转场、字卡滑入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-soft-01.wav",
+   "dur": 0.875,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.84,
+     "lead": 0.224,
+     "peak_db": -15.8,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/SoftWoosh01.wav",
+   "spectral_centroid_hz": 2503,
+   "decay_s": 0.2
+  },
+  {
+   "id": "whoosh/retro-soft-02",
+   "zh": "复古 SoftWoosh 2",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "轻转场、字卡滑入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-soft-02.wav",
+   "dur": 1.375,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.025,
+     "to": 0.84,
+     "lead": 0.195,
+     "peak_db": -5.6,
+     "gain": 0.479
+    }
+   ],
+   "source_name": "Woosh Sounds/SoftWoosh02.wav",
+   "spectral_centroid_hz": 1896,
+   "decay_s": 0.16
+  },
+  {
+   "id": "whoosh/retro-soft-03",
+   "zh": "复古 SoftWoosh 3",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "轻转场、字卡滑入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-soft-03.wav",
+   "dur": 1.417,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.04,
+     "to": 1.095,
+     "lead": 0.535,
+     "peak_db": -4.8,
+     "gain": 0.439
+    }
+   ],
+   "source_name": "Woosh Sounds/SoftWoosh03.wav",
+   "spectral_centroid_hz": 3517,
+   "decay_s": 0.17
+  },
+  {
+   "id": "whoosh/retro-soft-04",
+   "zh": "复古 SoftWoosh 4",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "轻转场、字卡滑入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-soft-04.wav",
+   "dur": 1.125,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.945,
+     "lead": 0.466,
+     "peak_db": -12.0,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Woosh Sounds/SoftWoosh04.wav",
+   "spectral_centroid_hz": 3473,
+   "decay_s": 0.2
+  },
+  {
+   "id": "whoosh/retro-soft-05",
+   "zh": "复古 SoftWoosh 5",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "轻转场、字卡滑入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-soft-05.wav",
+   "dur": 0.875,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.66,
+     "lead": 0.352,
+     "peak_db": -10.6,
+     "gain": 0.851
+    }
+   ],
+   "source_name": "Woosh Sounds/SoftWoosh05.wav",
+   "spectral_centroid_hz": 3631,
+   "decay_s": 0.21
+  },
+  {
+   "id": "whoosh/retro-soft-06",
+   "zh": "复古 SoftWoosh 6",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "轻转场、字卡滑入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-soft-06.wav",
+   "dur": 1.208,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.08,
+     "lead": 0.647,
+     "peak_db": -10.4,
+     "gain": 0.835
+    }
+   ],
+   "source_name": "Woosh Sounds/SoftWoosh06.wav",
+   "spectral_centroid_hz": 5163,
+   "decay_s": 0.19
+  },
+  {
+   "id": "whoosh/retro-thump-01",
+   "zh": "复古 ThumpWoosh 1",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "转场+落点（甩进来砸住）",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-thump-01.wav",
+   "dur": 1.292,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 1.015,
+     "lead": 0.016,
+     "peak_db": -2.8,
+     "gain": 0.346
+    }
+   ],
+   "source_name": "Woosh Sounds/ThumpWoosh.wav",
+   "spectral_centroid_hz": 2348,
+   "decay_s": 0.06
+  },
+  {
+   "id": "whoosh/retro-thump-02",
+   "zh": "复古 ThumpWoosh 2",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "转场+落点（甩进来砸住）",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-thump-02.wav",
+   "dur": 1.208,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.915,
+     "lead": 0.065,
+     "peak_db": -6.3,
+     "gain": 0.521
+    }
+   ],
+   "source_name": "Woosh Sounds/ThumpWoosh2.wav",
+   "spectral_centroid_hz": 4754,
+   "decay_s": 0.07
+  },
+  {
+   "id": "whoosh/retro-thump-03",
+   "zh": "复古 ThumpWoosh 3",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "转场+落点（甩进来砸住）",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-thump-03.wav",
+   "dur": 1.583,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.28,
+     "lead": 0.082,
+     "peak_db": -4.6,
+     "gain": 0.428
+    }
+   ],
+   "source_name": "Woosh Sounds/ThumpWoosh3.wav",
+   "spectral_centroid_hz": 6602,
+   "decay_s": 0.06
+  },
+  {
+   "id": "whoosh/retro-thump-04",
+   "zh": "复古 ThumpWoosh 4",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "转场+落点（甩进来砸住）",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-thump-04.wav",
+   "dur": 1.792,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.995,
+     "lead": 0.009,
+     "peak_db": 3.0,
+     "gain": 0.178
+    }
+   ],
+   "source_name": "Woosh Sounds/ThumpWoosh4.wav",
+   "spectral_centroid_hz": 5790,
+   "decay_s": 0.06
+  },
+  {
+   "id": "whoosh/retro-thump-05",
+   "zh": "复古 ThumpWoosh 5",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "转场+落点（甩进来砸住）",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-thump-05.wav",
+   "dur": 1.417,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.035,
+     "to": 1.09,
+     "lead": 0.078,
+     "peak_db": -1.4,
+     "gain": 0.296
+    }
+   ],
+   "source_name": "Woosh Sounds/ThumpWoosh5.wav",
+   "spectral_centroid_hz": 3778,
+   "decay_s": 0.07
+  },
+  {
+   "id": "whoosh/retro-thump-06",
+   "zh": "复古 ThumpWoosh 6",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "转场+落点（甩进来砸住）",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/retro-thump-06.wav",
+   "dur": 1.333,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.045,
+     "to": 0.435,
+     "lead": 0.046,
+     "peak_db": 1.7,
+     "gain": 0.207
+    }
+   ],
+   "source_name": "Woosh Sounds/ThumpWoosh6.wav",
+   "spectral_centroid_hz": 2722,
+   "decay_s": 0.05
+  },
+  {
+   "id": "whoosh/sou",
+   "zh": "嗖",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "东西飞走、快速出画",
+   "pack": "zimu",
+   "file": "sounds/whoosh/sou.mp3",
+   "dur": 0.496,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 0.496,
+     "lead": 0.141,
+     "peak_db": 0.8,
+     "gain": 0.228
+    }
+   ],
+   "source_name": "嗖.mp3",
+   "spectral_centroid_hz": 2317,
+   "decay_s": 0.09
+  },
+  {
+   "id": "whoosh/sou-light",
+   "zh": "轻快的嗖",
+   "cat": "whoosh",
+   "mode": "takes",
+   "use": "小元素飞入飞出",
+   "pack": "zimu",
+   "file": "sounds/whoosh/sou-light.mp3",
+   "dur": 3.084,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.09,
+     "to": 0.575,
+     "lead": 0.234,
+     "peak_db": -0.1,
+     "gain": 0.253
+    },
+    {
+     "from": 1.48,
+     "to": 1.895,
+     "lead": 0.16,
+     "peak_db": 1.5,
+     "gain": 0.211
+    },
+    {
+     "from": 2.925,
+     "to": 3.07,
+     "lead": 0.06,
+     "peak_db": -16.3,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "轻快的嗖.mp3",
+   "spectral_centroid_hz": 5061,
+   "decay_s": 0.12
+  },
+  {
+   "id": "whoosh/swish-01",
+   "zh": "Swish 1",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-01.wav",
+   "dur": 1.4,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.005,
+     "to": 1.4,
+     "lead": 0.51,
+     "peak_db": -15.5,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Swish Sounds/Swish01.wav",
+   "spectral_centroid_hz": 5341,
+   "decay_s": 0.66
+  },
+  {
+   "id": "whoosh/swish-02",
+   "zh": "Swish 2",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-02.wav",
+   "dur": 1.16,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 1.16,
+     "lead": 0.865,
+     "peak_db": -14.9,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Swish Sounds/Swish02.wav",
+   "spectral_centroid_hz": 5501,
+   "decay_s": 0.19
+  },
+  {
+   "id": "whoosh/swish-03",
+   "zh": "Swish 3",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-03.wav",
+   "dur": 1.56,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.56,
+     "lead": 0.554,
+     "peak_db": -20.2,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Swish Sounds/Swish03.wav",
+   "spectral_centroid_hz": 5003,
+   "decay_s": 0.72
+  },
+  {
+   "id": "whoosh/swish-04",
+   "zh": "Swish 4",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-04.wav",
+   "dur": 0.958,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.958,
+     "lead": 0.53,
+     "peak_db": -13.8,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Swish Sounds/Swish04.wav",
+   "spectral_centroid_hz": 2671,
+   "decay_s": 0.06
+  },
+  {
+   "id": "whoosh/swish-05",
+   "zh": "Swish 5",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-05.wav",
+   "dur": 1.0,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.05,
+     "to": 0.745,
+     "lead": 0.206,
+     "peak_db": -4.9,
+     "gain": 0.44
+    }
+   ],
+   "source_name": "Swish Sounds/Swish05.wav",
+   "spectral_centroid_hz": 1034,
+   "decay_s": 0.17
+  },
+  {
+   "id": "whoosh/swish-06",
+   "zh": "Swish 6",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-06.wav",
+   "dur": 2.583,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.05,
+     "to": 2.475,
+     "lead": 0.206,
+     "peak_db": -4.9,
+     "gain": 0.44
+    }
+   ],
+   "source_name": "Swish Sounds/Swish06.wav",
+   "spectral_centroid_hz": 3429,
+   "decay_s": 0.17
+  },
+  {
+   "id": "whoosh/swish-07",
+   "zh": "Swish 7",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-07.wav",
+   "dur": 1.708,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 1.705,
+     "lead": 0.382,
+     "peak_db": -11.8,
+     "gain": 0.974
+    }
+   ],
+   "source_name": "Swish Sounds/Swish07.wav",
+   "spectral_centroid_hz": 5830,
+   "decay_s": 0.57
+  },
+  {
+   "id": "whoosh/swish-08",
+   "zh": "Swish 8",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-08.wav",
+   "dur": 1.292,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.07,
+     "lead": 0.045,
+     "peak_db": -8.9,
+     "gain": 0.701
+    }
+   ],
+   "source_name": "Swish Sounds/Swish08.wav",
+   "spectral_centroid_hz": 5780,
+   "decay_s": 0.2
+  },
+  {
+   "id": "whoosh/swish-09",
+   "zh": "Swish 9",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-09.wav",
+   "dur": 0.583,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.583,
+     "lead": 0.392,
+     "peak_db": -10.5,
+     "gain": 0.845
+    }
+   ],
+   "source_name": "Swish Sounds/Swish09.wav",
+   "spectral_centroid_hz": 5780,
+   "decay_s": 0.05
+  },
+  {
+   "id": "whoosh/swish-10",
+   "zh": "Swish 10",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-10.wav",
+   "dur": 1.708,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.165,
+     "to": 1.45,
+     "lead": 0.57,
+     "peak_db": -9.9,
+     "gain": 0.782
+    }
+   ],
+   "source_name": "Swish Sounds/Swish10.wav",
+   "spectral_centroid_hz": 3859,
+   "decay_s": 0.63
+  },
+  {
+   "id": "whoosh/swish-11",
+   "zh": "Swish 11",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-11.wav",
+   "dur": 0.917,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.917,
+     "lead": 0.755,
+     "peak_db": -12.1,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Swish Sounds/Swish11.wav",
+   "spectral_centroid_hz": 5530,
+   "decay_s": 0.22
+  },
+  {
+   "id": "whoosh/swish-12",
+   "zh": "Swish 12",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-12.wav",
+   "dur": 0.708,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.708,
+     "lead": 0.404,
+     "peak_db": -5.1,
+     "gain": 0.451
+    }
+   ],
+   "source_name": "Swish Sounds/Swish12.wav",
+   "spectral_centroid_hz": 6219,
+   "decay_s": 0.15
+  },
+  {
+   "id": "whoosh/swish-13",
+   "zh": "Swish 13",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "细的划过、文字扫入",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-13.wav",
+   "dur": 0.958,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.958,
+     "lead": 0.602,
+     "peak_db": -7.4,
+     "gain": 0.589
+    }
+   ],
+   "source_name": "Swish Sounds/Swish13.wav",
+   "spectral_centroid_hz": 5912,
+   "decay_s": 0.13
+  },
+  {
+   "id": "whoosh/swish-click",
+   "zh": "Swish 带咔哒",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "甩进来卡住",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-click.wav",
+   "dur": 1.917,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 1.917,
+     "lead": 1.048,
+     "peak_db": -3.4,
+     "gain": 0.372
+    }
+   ],
+   "source_name": "Swish Sounds/SwishClick.wav",
+   "spectral_centroid_hz": 8803,
+   "decay_s": 0.05
+  },
+  {
+   "id": "whoosh/swish-heavy-01",
+   "zh": "重 Swish 1",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "大物件甩过、重转场",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-heavy-01.wav",
+   "dur": 2.25,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 2.25,
+     "lead": 1.228,
+     "peak_db": -14.5,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Swish Sounds/SwishDino.wav",
+   "spectral_centroid_hz": 1716,
+   "decay_s": 0.07
+  },
+  {
+   "id": "whoosh/swish-heavy-02",
+   "zh": "重 Swish 2",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "大物件甩过、重转场",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-heavy-02.wav",
+   "dur": 3.792,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.04,
+     "to": 3.335,
+     "lead": 1.992,
+     "peak_db": -1.6,
+     "gain": 0.301
+    }
+   ],
+   "source_name": "Swish Sounds/SwishDino2.wav",
+   "spectral_centroid_hz": 1162,
+   "decay_s": 0.02
+  },
+  {
+   "id": "whoosh/swish-heavy-03",
+   "zh": "重 Swish 3",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "大物件甩过、重转场",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-heavy-03.wav",
+   "dur": 2.708,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.035,
+     "to": 2.57,
+     "lead": 2.024,
+     "peak_db": 2.3,
+     "gain": 0.193
+    }
+   ],
+   "source_name": "Swish Sounds/SwishDino3.wav",
+   "spectral_centroid_hz": 1921,
+   "decay_s": 0.06
+  },
+  {
+   "id": "whoosh/swish-heavy-05",
+   "zh": "重 Swish 5",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "大物件甩过、重转场",
+   "pack": "retro-film",
+   "file": "sounds/whoosh/swish-heavy-05.wav",
+   "dur": 2.792,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 2.792,
+     "lead": 0.776,
+     "peak_db": -6.6,
+     "gain": 0.538
+    }
+   ],
+   "source_name": "Swish Sounds/SwishDino5.wav",
+   "spectral_centroid_hz": 1925,
+   "decay_s": 0.03
+  },
+  {
+   "id": "whoosh/swoosh-clean",
+   "zh": "干净 swoosh",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "干净的甩镜、大位移",
+   "pack": "hq",
+   "file": "sounds/whoosh/swoosh-clean.mp3",
+   "dur": 2.064,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.17,
+     "to": 1.585,
+     "lead": 0.537,
+     "peak_db": -1.2,
+     "gain": 0.287
+    }
+   ],
+   "source_name": "universfield-swoosh-027-454865.mp3",
+   "spectral_centroid_hz": 786,
+   "decay_s": 0.19
+  },
+  {
+   "id": "whoosh/transition-coat",
+   "zh": "衣料甩动转场",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "柔一点的转场、布料感甩镜",
+   "pack": "hq",
+   "file": "sounds/whoosh/transition-coat.mp3",
+   "dur": 1.933,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.575,
+     "to": 1.475,
+     "lead": 0.292,
+     "peak_db": -11.2,
+     "gain": 0.915
+    }
+   ],
+   "source_name": "trading_nation-transition-coat-121423.mp3",
+   "spectral_centroid_hz": 880,
+   "decay_s": 0.3
+  },
+  {
+   "id": "whoosh/whoosh-a",
+   "zh": "Whoosh A",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "画面切换、图层拉开",
+   "pack": "hq",
+   "file": "sounds/whoosh/whoosh-a.mp3",
+   "dur": 1.463,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 1.31,
+     "lead": 0.333,
+     "peak_db": -8.1,
+     "gain": 0.637
+    }
+   ],
+   "source_name": "Whoosh.mp3",
+   "spectral_centroid_hz": 1743,
+   "decay_s": 0.13
+  },
+  {
+   "id": "whoosh/whoosh-b",
+   "zh": "Whoosh B",
+   "cat": "whoosh",
+   "mode": "one",
+   "use": "画面切换（和 A 轮换）",
+   "pack": "hq",
+   "file": "sounds/whoosh/whoosh-b.mp3",
+   "dur": 1.541,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.105,
+     "to": 1.265,
+     "lead": 0.319,
+     "peak_db": -3.5,
+     "gain": 0.375
+    }
+   ],
+   "source_name": "Whoosh_1.mp3",
+   "spectral_centroid_hz": 2122,
+   "decay_s": 0.12
+  },
+  {
+   "id": "click/button",
+   "zh": "按钮按动",
+   "cat": "click",
+   "mode": "one",
+   "use": "按下按钮、开关、确认",
+   "pack": "hq",
+   "file": "sounds/click/button.wav",
+   "dur": 0.59,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 0.36,
+     "lead": 0.016,
+     "peak_db": 1.8,
+     "gain": 0.181
+    }
+   ],
+   "source_name": "SFX015_按钮按动_Button.wav",
+   "spectral_centroid_hz": 2480,
+   "decay_s": 0.03
+  },
+  {
+   "id": "click/dial-01",
+   "zh": "旋钮 1",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-01.wav",
+   "dur": 0.625,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.02,
+     "to": 0.625,
+     "lead": 0.033,
+     "peak_db": -3.7,
+     "gain": 0.343
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials01.wav",
+   "spectral_centroid_hz": 9947,
+   "decay_s": 0.13
+  },
+  {
+   "id": "click/dial-02",
+   "zh": "旋钮 2",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-02.wav",
+   "dur": 0.667,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.02,
+     "to": 0.667,
+     "lead": 0.019,
+     "peak_db": -2.6,
+     "gain": 0.303
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials02.wav",
+   "spectral_centroid_hz": 10455,
+   "decay_s": 0.21
+  },
+  {
+   "id": "click/dial-03",
+   "zh": "旋钮 3",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-03.wav",
+   "dur": 1.625,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 1.605,
+     "lead": 0.061,
+     "peak_db": -6.1,
+     "gain": 0.45
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials03.wav",
+   "spectral_centroid_hz": 9902,
+   "decay_s": 0.05
+  },
+  {
+   "id": "click/dial-04",
+   "zh": "旋钮 4",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-04.wav",
+   "dur": 0.958,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.02,
+     "to": 0.958,
+     "lead": 0.012,
+     "peak_db": -5.6,
+     "gain": 0.426
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials04.wav",
+   "spectral_centroid_hz": 10230,
+   "decay_s": 0.08
+  },
+  {
+   "id": "click/dial-05",
+   "zh": "旋钮 5",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-05.wav",
+   "dur": 1.0,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.975,
+     "lead": 0.072,
+     "peak_db": -9.7,
+     "gain": 0.683
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials05.wav",
+   "spectral_centroid_hz": 6030,
+   "decay_s": 0.03
+  },
+  {
+   "id": "click/dial-06",
+   "zh": "旋钮 6",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-06.wav",
+   "dur": 0.917,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.11,
+     "to": 0.615,
+     "lead": 0.013,
+     "peak_db": 1.7,
+     "gain": 0.184
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials06.wav",
+   "spectral_centroid_hz": 7279,
+   "decay_s": 0.01
+  },
+  {
+   "id": "click/dial-07",
+   "zh": "旋钮 7",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-07.wav",
+   "dur": 1.0,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.645,
+     "lead": 0.436,
+     "peak_db": 3.0,
+     "gain": 0.158
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials07.wav",
+   "spectral_centroid_hz": 7258,
+   "decay_s": 0.01
+  },
+  {
+   "id": "click/dial-08",
+   "zh": "旋钮 8",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-08.wav",
+   "dur": 1.042,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.66,
+     "lead": 0.067,
+     "peak_db": -2.3,
+     "gain": 0.292
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials08.wav",
+   "spectral_centroid_hz": 7420,
+   "decay_s": 0.02
+  },
+  {
+   "id": "click/dial-09",
+   "zh": "旋钮 9",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-09.wav",
+   "dur": 1.042,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.13,
+     "to": 0.815,
+     "lead": 0.29,
+     "peak_db": 1.9,
+     "gain": 0.18
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials09.wav",
+   "spectral_centroid_hz": 6743,
+   "decay_s": 0.01
+  },
+  {
+   "id": "click/dial-10",
+   "zh": "旋钮 10",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-10.wav",
+   "dur": 1.208,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 0.83,
+     "lead": 0.232,
+     "peak_db": -1.7,
+     "gain": 0.272
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials10.wav",
+   "spectral_centroid_hz": 6150,
+   "decay_s": 0.02
+  },
+  {
+   "id": "click/dial-11",
+   "zh": "旋钮 11",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-11.wav",
+   "dur": 0.625,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.045,
+     "to": 0.39,
+     "lead": 0.025,
+     "peak_db": 3.0,
+     "gain": 0.158
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials11.wav",
+   "spectral_centroid_hz": 7365,
+   "decay_s": 0.01
+  },
+  {
+   "id": "click/dial-12",
+   "zh": "旋钮 12",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-12.wav",
+   "dur": 0.458,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.01,
+     "to": 0.405,
+     "lead": 0.141,
+     "peak_db": 3.0,
+     "gain": 0.158
+    }
+   ],
+   "source_name": "Ticks & Clicks/dials12.wav",
+   "spectral_centroid_hz": 8179,
+   "decay_s": 0.02
+  },
+  {
+   "id": "click/dial-13",
+   "zh": "旋钮 13",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-13.wav",
+   "dur": 0.792,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.575,
+     "lead": 0.081,
+     "peak_db": -3.3,
+     "gain": 0.328
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials13.wav",
+   "spectral_centroid_hz": 8612,
+   "decay_s": 0.04
+  },
+  {
+   "id": "click/dial-14",
+   "zh": "旋钮 14",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-14.wav",
+   "dur": 1.042,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.055,
+     "to": 0.735,
+     "lead": 0.019,
+     "peak_db": -5.1,
+     "gain": 0.402
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials14.wav",
+   "spectral_centroid_hz": 8260,
+   "decay_s": 0.02
+  },
+  {
+   "id": "click/dial-15",
+   "zh": "旋钮 15",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-15.wav",
+   "dur": 0.917,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0.085,
+     "to": 0.66,
+     "lead": 0.012,
+     "peak_db": -4.1,
+     "gain": 0.357
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials15.wav",
+   "spectral_centroid_hz": 8904,
+   "decay_s": 0.04
+  },
+  {
+   "id": "click/dial-16",
+   "zh": "旋钮 16",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-16.wav",
+   "dur": 1.458,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.05,
+     "to": 1.29,
+     "lead": 0.018,
+     "peak_db": -7.1,
+     "gain": 0.506
+    }
+   ],
+   "source_name": "Ticks & Clicks/Dials16.wav",
+   "spectral_centroid_hz": 8444,
+   "decay_s": 0.06
+  },
+  {
+   "id": "click/dial-17",
+   "zh": "旋钮 17",
+   "cat": "click",
+   "mode": "one",
+   "use": "拨旋钮、档位切换、数字一格一格变",
+   "pack": "retro-film",
+   "file": "sounds/click/dial-17.wav",
+   "dur": 0.792,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.725,
+     "lead": 0.032,
+     "peak_db": -8.8,
+     "gain": 0.617
+    }
+   ],
+   "source_name": "Ticks & Clicks/dials17.wav",
+   "spectral_centroid_hz": 8747,
+   "decay_s": 0.03
+  },
+  {
+   "id": "click/game-click",
+   "zh": "游戏点击",
+   "cat": "click",
+   "mode": "one",
+   "use": "打叉、编号、格子逐个出现",
+   "pack": "hq",
+   "file": "sounds/click/game-click.wav",
+   "dur": 0.231,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.01,
+     "to": 0.18,
+     "lead": 0.017,
+     "peak_db": 1.2,
+     "gain": 0.195
+    }
+   ],
+   "source_name": "任务游戏界面点击型.wav",
+   "spectral_centroid_hz": 5298,
+   "decay_s": 0.05
+  },
+  {
+   "id": "click/mouse-01",
+   "zh": "鼠标点击 1",
+   "cat": "click",
+   "mode": "one",
+   "use": "点按钮、点链接、选中",
+   "pack": "zimu",
+   "file": "sounds/click/mouse-01.mp3",
+   "dur": 0.315,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.065,
+     "to": 0.315,
+     "lead": 0.042,
+     "peak_db": -1.1,
+     "gain": 0.256
+    }
+   ],
+   "source_name": "鼠标点击.mp3",
+   "spectral_centroid_hz": 10203,
+   "decay_s": 0.01
+  },
+  {
+   "id": "click/mouse-02",
+   "zh": "鼠标点击 2",
+   "cat": "click",
+   "mode": "one",
+   "use": "双击、点按钮",
+   "pack": "zimu",
+   "file": "sounds/click/mouse-02.mp3",
+   "dur": 0.653,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.065,
+     "to": 0.653,
+     "lead": 0.074,
+     "peak_db": 0.0,
+     "gain": 0.223
+    }
+   ],
+   "source_name": "鼠标点击2.mp3",
+   "spectral_centroid_hz": 6550,
+   "decay_s": 0.05
+  },
+  {
+   "id": "click/retro-click-01",
+   "zh": "复古咔哒 1",
+   "cat": "click",
+   "mode": "one",
+   "use": "胶片机咔哒、定格、小元素出现",
+   "pack": "retro-film",
+   "file": "sounds/click/retro-click-01.wav",
+   "dur": 0.5,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.5,
+     "lead": 0.057,
+     "peak_db": -10.5,
+     "gain": 0.753
+    }
+   ],
+   "source_name": "Ticks & Clicks/Clicks.wav",
+   "spectral_centroid_hz": 6888,
+   "decay_s": 0.03
+  },
+  {
+   "id": "click/retro-click-02",
+   "zh": "复古咔哒 2",
+   "cat": "click",
+   "mode": "one",
+   "use": "胶片机咔哒、定格、小元素出现",
+   "pack": "retro-film",
+   "file": "sounds/click/retro-click-02.wav",
+   "dur": 0.625,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.625,
+     "lead": 0.15,
+     "peak_db": -2.8,
+     "gain": 0.307
+    }
+   ],
+   "source_name": "Ticks & Clicks/Clicks02.wav",
+   "spectral_centroid_hz": 7586,
+   "decay_s": 0.02
+  },
+  {
+   "id": "click/retro-click-03",
+   "zh": "复古咔哒 3",
+   "cat": "click",
+   "mode": "one",
+   "use": "胶片机咔哒、定格、小元素出现",
+   "pack": "retro-film",
+   "file": "sounds/click/retro-click-03.wav",
+   "dur": 0.708,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.425,
+     "lead": 0.286,
+     "peak_db": -1.4,
+     "gain": 0.262
+    }
+   ],
+   "source_name": "Ticks & Clicks/Clicks03.wav",
+   "spectral_centroid_hz": 8151,
+   "decay_s": 0.02
+  },
+  {
+   "id": "click/retro-click-04",
+   "zh": "复古咔哒 4",
+   "cat": "click",
+   "mode": "one",
+   "use": "胶片机咔哒、定格、小元素出现",
+   "pack": "retro-film",
+   "file": "sounds/click/retro-click-04.wav",
+   "dur": 0.75,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.75,
+     "lead": 0.118,
+     "peak_db": 3.0,
+     "gain": 0.158
+    }
+   ],
+   "source_name": "Ticks & Clicks/Clicks04.wav",
+   "spectral_centroid_hz": 4584,
+   "decay_s": 0.09
+  },
+  {
+   "id": "click/retro-click-05",
+   "zh": "复古咔哒 5",
+   "cat": "click",
+   "mode": "one",
+   "use": "胶片机咔哒、定格、小元素出现",
+   "pack": "retro-film",
+   "file": "sounds/click/retro-click-05.wav",
+   "dur": 0.458,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.045,
+     "to": 0.315,
+     "lead": 0.016,
+     "peak_db": 3.0,
+     "gain": 0.158
+    }
+   ],
+   "source_name": "Ticks & Clicks/Clicks05.wav",
+   "spectral_centroid_hz": 6751,
+   "decay_s": 0.03
+  },
+  {
+   "id": "click/retro-click-06",
+   "zh": "复古咔哒 6",
+   "cat": "click",
+   "mode": "one",
+   "use": "胶片机咔哒、定格、小元素出现",
+   "pack": "retro-film",
+   "file": "sounds/click/retro-click-06.wav",
+   "dur": 0.542,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.18,
+     "to": 0.46,
+     "lead": 0.014,
+     "peak_db": 1.5,
+     "gain": 0.189
+    }
+   ],
+   "source_name": "Ticks & Clicks/Clicks06.wav",
+   "spectral_centroid_hz": 6081,
+   "decay_s": 0.02
+  },
+  {
+   "id": "click/retro-click-07",
+   "zh": "复古咔哒 7",
+   "cat": "click",
+   "mode": "one",
+   "use": "胶片机咔哒、定格、小元素出现",
+   "pack": "retro-film",
+   "file": "sounds/click/retro-click-07.wav",
+   "dur": 1.458,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.458,
+     "lead": 0.228,
+     "peak_db": -9.5,
+     "gain": 0.668
+    }
+   ],
+   "source_name": "Ticks & Clicks/Clicks07.wav",
+   "spectral_centroid_hz": 3329,
+   "decay_s": 0.08
+  },
+  {
+   "id": "click/retro-click-08",
+   "zh": "复古咔哒 8",
+   "cat": "click",
+   "mode": "one",
+   "use": "胶片机咔哒、定格、小元素出现",
+   "pack": "retro-film",
+   "file": "sounds/click/retro-click-08.wav",
+   "dur": 0.917,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.07,
+     "to": 0.835,
+     "lead": 0.579,
+     "peak_db": -4.4,
+     "gain": 0.371
+    }
+   ],
+   "source_name": "Ticks & Clicks/Clicks08.wav",
+   "spectral_centroid_hz": 5190,
+   "decay_s": 0.05
+  },
+  {
+   "id": "click/retro-click-09",
+   "zh": "复古咔哒 9",
+   "cat": "click",
+   "mode": "one",
+   "use": "胶片机咔哒、定格、小元素出现",
+   "pack": "retro-film",
+   "file": "sounds/click/retro-click-09.wav",
+   "dur": 0.875,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.04,
+     "to": 0.675,
+     "lead": 0.29,
+     "peak_db": 1.0,
+     "gain": 0.2
+    }
+   ],
+   "source_name": "Ticks & Clicks/Clicks09.wav",
+   "spectral_centroid_hz": 6875,
+   "decay_s": 0.05
+  },
+  {
+   "id": "click/retro-click-10",
+   "zh": "复古咔哒 10",
+   "cat": "click",
+   "mode": "one",
+   "use": "胶片机咔哒、定格、小元素出现",
+   "pack": "retro-film",
+   "file": "sounds/click/retro-click-10.wav",
+   "dur": 0.875,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.875,
+     "lead": 0.619,
+     "peak_db": 3.0,
+     "gain": 0.158
+    }
+   ],
+   "source_name": "Ticks & Clicks/Clicks10.wav",
+   "spectral_centroid_hz": 7585,
+   "decay_s": 0.02
+  },
+  {
+   "id": "click/switch-01",
+   "zh": "开关 1",
+   "cat": "click",
+   "mode": "one",
+   "use": "开关、开灯",
+   "pack": "zimu",
+   "file": "sounds/click/switch-01.mp3",
+   "dur": 0.55,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.44,
+     "lead": 0.174,
+     "peak_db": 2.8,
+     "gain": 0.161
+    }
+   ],
+   "source_name": "开关/开关1.mp3",
+   "spectral_centroid_hz": 9143,
+   "decay_s": 0.02
+  },
+  {
+   "id": "click/switch-02",
+   "zh": "开关 2",
+   "cat": "click",
+   "mode": "one",
+   "use": "开关、开灯",
+   "pack": "zimu",
+   "file": "sounds/click/switch-02.mp3",
+   "dur": 0.34,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.02,
+     "to": 0.335,
+     "lead": 0.156,
+     "peak_db": 1.6,
+     "gain": 0.187
+    }
+   ],
+   "source_name": "开关/开关2.mp3",
+   "spectral_centroid_hz": 7748,
+   "decay_s": 0.03
+  },
+  {
+   "id": "click/switch-03",
+   "zh": "开关 3",
+   "cat": "click",
+   "mode": "one",
+   "use": "开关、开灯",
+   "pack": "zimu",
+   "file": "sounds/click/switch-03.mp3",
+   "dur": 0.287,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.025,
+     "to": 0.27,
+     "lead": 0.023,
+     "peak_db": 1.7,
+     "gain": 0.185
+    }
+   ],
+   "source_name": "开关/开关3.mp3",
+   "spectral_centroid_hz": 5805,
+   "decay_s": 0.05
+  },
+  {
+   "id": "click/switch-old",
+   "zh": "老式开关翻转",
+   "cat": "click",
+   "mode": "takes",
+   "use": "拨开关、开灯关灯",
+   "pack": "zimu",
+   "file": "sounds/click/switch-old.mp3",
+   "dur": 1.828,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.08,
+     "to": 0.65,
+     "lead": 0.058,
+     "peak_db": 2.9,
+     "gain": 0.16
+    },
+    {
+     "from": 1.2,
+     "to": 1.295,
+     "lead": 0.007,
+     "peak_db": -23.6,
+     "gain": 1.0
+    },
+    {
+     "from": 1.77,
+     "to": 1.828,
+     "lead": 0.0,
+     "peak_db": -27.1,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "老式开关翻转.mp3",
+   "spectral_centroid_hz": 4408,
+   "decay_s": 0.18
+  },
+  {
+   "id": "paper/book-flip-a",
+   "zh": "翻书（多声）A",
+   "cat": "paper",
+   "mode": "takes",
+   "use": "连续翻资料、一页一页",
+   "pack": "zimu",
+   "file": "sounds/paper/book-flip-a.mp3",
+   "dur": 54.491,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.405,
+     "to": 0.69,
+     "lead": 0.014,
+     "peak_db": -10.1,
+     "gain": 0.906
+    },
+    {
+     "from": 1.265,
+     "to": 1.71,
+     "lead": 0.015,
+     "peak_db": -9.5,
+     "gain": 0.846
+    },
+    {
+     "from": 1.915,
+     "to": 2.86,
+     "lead": 0.108,
+     "peak_db": -10.3,
+     "gain": 0.924
+    },
+    {
+     "from": 5.465,
+     "to": 5.84,
+     "lead": 0.226,
+     "peak_db": 1.1,
+     "gain": 0.248
+    },
+    {
+     "from": 8.48,
+     "to": 8.745,
+     "lead": 0.109,
+     "peak_db": 2.5,
+     "gain": 0.211
+    },
+    {
+     "from": 11.245,
+     "to": 12.445,
+     "lead": 0.304,
+     "peak_db": 2.6,
+     "gain": 0.208
+    },
+    {
+     "from": 15.16,
+     "to": 16.755,
+     "lead": 0.166,
+     "peak_db": 1.1,
+     "gain": 0.247
+    },
+    {
+     "from": 18.63,
+     "to": 19.255,
+     "lead": 0.181,
+     "peak_db": -4.7,
+     "gain": 0.483
+    },
+    {
+     "from": 20.66,
+     "to": 21.005,
+     "lead": 0.009,
+     "peak_db": -17.9,
+     "gain": 1.0
+    },
+    {
+     "from": 21.195,
+     "to": 21.37,
+     "lead": 0.011,
+     "peak_db": -23.6,
+     "gain": 1.0
+    },
+    {
+     "from": 24.33,
+     "to": 24.845,
+     "lead": 0.354,
+     "peak_db": 1.2,
+     "gain": 0.245
+    },
+    {
+     "from": 25.74,
+     "to": 26.115,
+     "lead": 0.204,
+     "peak_db": 4.3,
+     "gain": 0.172
+    }
+   ],
+   "source_name": "翻书音效/02731d0ecdc2a10a13e2320ce1cfd0d5.mp3",
+   "spectral_centroid_hz": 5362,
+   "decay_s": 0.02
+  },
+  {
+   "id": "paper/book-flip-b",
+   "zh": "翻书（多声）B",
+   "cat": "paper",
+   "mode": "takes",
+   "use": "连续翻资料、一页一页",
+   "pack": "zimu",
+   "file": "sounds/paper/book-flip-b.mp3",
+   "dur": 40.908,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0.98,
+     "to": 2.975,
+     "lead": 0.347,
+     "peak_db": -7.3,
+     "gain": 0.654
+    },
+    {
+     "from": 3.33,
+     "to": 4.71,
+     "lead": 0.017,
+     "peak_db": -17.5,
+     "gain": 1.0
+    },
+    {
+     "from": 5.495,
+     "to": 6.07,
+     "lead": 0.01,
+     "peak_db": -20.1,
+     "gain": 1.0
+    },
+    {
+     "from": 7.075,
+     "to": 8.485,
+     "lead": 0.292,
+     "peak_db": -8.1,
+     "gain": 0.714
+    },
+    {
+     "from": 9.105,
+     "to": 10.145,
+     "lead": 0.139,
+     "peak_db": -11.2,
+     "gain": 1.0
+    },
+    {
+     "from": 11.145,
+     "to": 12.71,
+     "lead": 0.019,
+     "peak_db": -4.1,
+     "gain": 0.454
+    },
+    {
+     "from": 13.63,
+     "to": 15.305,
+     "lead": 0.267,
+     "peak_db": -8.4,
+     "gain": 0.744
+    },
+    {
+     "from": 16.47,
+     "to": 16.625,
+     "lead": 0.002,
+     "peak_db": -28.5,
+     "gain": 1.0
+    },
+    {
+     "from": 16.775,
+     "to": 17.275,
+     "lead": 0.014,
+     "peak_db": -27.0,
+     "gain": 1.0
+    },
+    {
+     "from": 17.395,
+     "to": 18.66,
+     "lead": 0.221,
+     "peak_db": -12.6,
+     "gain": 1.0
+    },
+    {
+     "from": 19.365,
+     "to": 20.415,
+     "lead": 0.269,
+     "peak_db": -3.9,
+     "gain": 0.442
+    },
+    {
+     "from": 21.49,
+     "to": 22.53,
+     "lead": 0.09,
+     "peak_db": -7.8,
+     "gain": 0.689
+    }
+   ],
+   "source_name": "翻书音效/036c88da1f14b8385c5c8a5dc432f2b6.mp3",
+   "spectral_centroid_hz": 4274,
+   "decay_s": 0.22
+  },
+  {
+   "id": "paper/book-flip-single",
+   "zh": "翻书一页",
+   "cat": "paper",
+   "mode": "one",
+   "use": "翻到下一页",
+   "pack": "zimu",
+   "file": "sounds/paper/book-flip-single.mp3",
+   "dur": 2.011,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.54,
+     "to": 1.605,
+     "lead": 0.391,
+     "peak_db": 2.0,
+     "gain": 0.223
+    }
+   ],
+   "source_name": "翻书音效/02cb79d3dd9c0a5e8b52bac43338ec6d.mp3",
+   "spectral_centroid_hz": 2988,
+   "decay_s": 0.11
+  },
+  {
+   "id": "paper/book-riffle-long",
+   "zh": "长段翻书",
+   "cat": "paper",
+   "mode": "bed",
+   "use": "快速翻一整本、找资料",
+   "pack": "zimu",
+   "file": "sounds/paper/book-riffle-long.mp3",
+   "dur": 35.396,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 35.396,
+     "lead": 0.772,
+     "peak_db": 3.4,
+     "gain": 0.191
+    }
+   ],
+   "source_name": "翻书音效/e83dd6472ad263196007e95644063d86.mp3",
+   "spectral_centroid_hz": 5931,
+   "decay_s": 1.11
+  },
+  {
+   "id": "paper/book-split",
+   "zh": "单本分页（很响）",
+   "cat": "paper",
+   "mode": "takes",
+   "use": "单张大图落位、白牌出现",
+   "pack": "hq",
+   "file": "sounds/paper/book-split.wav",
+   "dur": 2.592,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.065,
+     "to": 0.61,
+     "lead": 0.037,
+     "peak_db": 1.3,
+     "gain": 0.241
+    },
+    {
+     "from": 1.775,
+     "to": 2.38,
+     "lead": 0.233,
+     "peak_db": 1.6,
+     "gain": 0.236
+    }
+   ],
+   "source_name": "单本分页.wav",
+   "spectral_centroid_hz": 3750,
+   "decay_s": 0.02
+  },
+  {
+   "id": "paper/magazine-flip",
+   "zh": "杂志翻页",
+   "cat": "paper",
+   "mode": "takes",
+   "use": "一组图入场、图片落档",
+   "pack": "hq",
+   "file": "sounds/paper/magazine-flip.wav",
+   "dur": 6.294,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.09,
+     "to": 1.615,
+     "lead": 0.747,
+     "peak_db": -2.2,
+     "gain": 0.365
+    },
+    {
+     "from": 2.065,
+     "to": 3.685,
+     "lead": 0.389,
+     "peak_db": -0.8,
+     "gain": 0.31
+    },
+    {
+     "from": 4.085,
+     "to": 6.095,
+     "lead": 0.051,
+     "peak_db": 0.7,
+     "gain": 0.26
+    }
+   ],
+   "source_name": "纸杂志翻页.wav",
+   "spectral_centroid_hz": 3930,
+   "decay_s": 0.1
+  },
+  {
+   "id": "paper/newspaper-01",
+   "zh": "翻报纸 1",
+   "cat": "paper",
+   "mode": "one",
+   "use": "报纸/新闻截图入场、翻到下一版",
+   "pack": "zimu",
+   "file": "sounds/paper/newspaper-01.mp3",
+   "dur": 1.437,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.08,
+     "to": 1.35,
+     "lead": 0.292,
+     "peak_db": -10.9,
+     "gain": 0.992
+    }
+   ],
+   "source_name": "翻页/报纸一.mp3",
+   "spectral_centroid_hz": 3952,
+   "decay_s": 0.13
+  },
+  {
+   "id": "paper/newspaper-02",
+   "zh": "翻报纸 2",
+   "cat": "paper",
+   "mode": "one",
+   "use": "报纸/新闻截图入场、翻到下一版",
+   "pack": "zimu",
+   "file": "sounds/paper/newspaper-02.mp3",
+   "dur": 1.672,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.225,
+     "to": 1.345,
+     "lead": 0.337,
+     "peak_db": -4.3,
+     "gain": 0.462
+    }
+   ],
+   "source_name": "翻页/报纸二.mp3",
+   "spectral_centroid_hz": 4507,
+   "decay_s": 0.05
+  },
+  {
+   "id": "paper/newspaper-03",
+   "zh": "翻报纸 3",
+   "cat": "paper",
+   "mode": "one",
+   "use": "报纸/新闻截图入场、翻到下一版",
+   "pack": "zimu",
+   "file": "sounds/paper/newspaper-03.mp3",
+   "dur": 2.273,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.46,
+     "to": 1.9,
+     "lead": 0.464,
+     "peak_db": -3.8,
+     "gain": 0.438
+    }
+   ],
+   "source_name": "翻页/报纸三.mp3",
+   "spectral_centroid_hz": 4732,
+   "decay_s": 0.04
+  },
+  {
+   "id": "paper/newspaper-04",
+   "zh": "翻报纸 4",
+   "cat": "paper",
+   "mode": "one",
+   "use": "报纸/新闻截图入场、翻到下一版",
+   "pack": "zimu",
+   "file": "sounds/paper/newspaper-04.mp3",
+   "dur": 1.176,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.175,
+     "to": 1.176,
+     "lead": 0.264,
+     "peak_db": -4.9,
+     "gain": 0.495
+    }
+   ],
+   "source_name": "翻页/报纸四.mp3",
+   "spectral_centroid_hz": 4078,
+   "decay_s": 0.02
+  },
+  {
+   "id": "paper/newspaper-05",
+   "zh": "翻报纸 5",
+   "cat": "paper",
+   "mode": "one",
+   "use": "报纸/新闻截图入场、翻到下一版",
+   "pack": "zimu",
+   "file": "sounds/paper/newspaper-05.mp3",
+   "dur": 1.541,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 1.455,
+     "lead": 0.209,
+     "peak_db": -6.9,
+     "gain": 0.624
+    }
+   ],
+   "source_name": "翻页/报纸五.mp3",
+   "spectral_centroid_hz": 2724,
+   "decay_s": 0.02
+  },
+  {
+   "id": "paper/newspaper-06",
+   "zh": "翻报纸 6",
+   "cat": "paper",
+   "mode": "one",
+   "use": "报纸/新闻截图入场、翻到下一版",
+   "pack": "zimu",
+   "file": "sounds/paper/newspaper-06.mp3",
+   "dur": 2.22,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.045,
+     "to": 1.72,
+     "lead": 0.315,
+     "peak_db": -2.2,
+     "gain": 0.363
+    }
+   ],
+   "source_name": "翻页/报纸六.mp3",
+   "spectral_centroid_hz": 2772,
+   "decay_s": 0.12
+  },
+  {
+   "id": "paper/page-single",
+   "zh": "翻页单页",
+   "cat": "paper",
+   "mode": "one",
+   "use": "单张图入场",
+   "pack": "hq",
+   "file": "sounds/paper/page-single.wav",
+   "dur": 0.417,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0.04,
+     "to": 0.395,
+     "lead": 0.104,
+     "peak_db": -0.4,
+     "gain": 0.297
+    }
+   ],
+   "source_name": "翻页单页.wav",
+   "spectral_centroid_hz": 6378,
+   "decay_s": 0.06
+  },
+  {
+   "id": "paper/page-turn",
+   "zh": "翻页",
+   "cat": "paper",
+   "mode": "one",
+   "use": "单张图入场、抽卡翻牌",
+   "pack": "hq",
+   "file": "sounds/paper/page-turn.wav",
+   "dur": 0.406,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.406,
+     "lead": 0.004,
+     "peak_db": -0.2,
+     "gain": 0.287
+    }
+   ],
+   "source_name": "翻页.wav",
+   "spectral_centroid_hz": 4122,
+   "decay_s": 0.22
+  },
+  {
+   "id": "paper/slap",
+   "zh": "纸张拍下落位",
+   "cat": "paper",
+   "mode": "one",
+   "use": "卡片/截图落下",
+   "pack": "hq",
+   "file": "sounds/paper/slap.wav",
+   "dur": 0.6,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.02,
+     "to": 0.6,
+     "lead": 0.295,
+     "peak_db": -3.5,
+     "gain": 0.419
+    }
+   ],
+   "source_name": "纸张_拍下落位_slap.wav",
+   "spectral_centroid_hz": 4758,
+   "decay_s": 0.03
+  },
+  {
+   "id": "paper/slide",
+   "zh": "纸张滑入",
+   "cat": "paper",
+   "mode": "one",
+   "use": "纸张滑入、荧光笔条",
+   "pack": "hq",
+   "file": "sounds/paper/slide.wav",
+   "dur": 0.667,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.667,
+     "lead": 0.133,
+     "peak_db": -3.2,
+     "gain": 0.409
+    }
+   ],
+   "source_name": "纸张_滑入摩擦_slide.wav",
+   "spectral_centroid_hz": 5823,
+   "decay_s": 0.14
+  },
+  {
+   "id": "paper/snap",
+   "zh": "纸张回正轻拍",
+   "cat": "paper",
+   "mode": "one",
+   "use": "盖章、卡片回正",
+   "pack": "hq",
+   "file": "sounds/paper/snap.wav",
+   "dur": 0.4,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.075,
+     "to": 0.395,
+     "lead": 0.123,
+     "peak_db": -2.9,
+     "gain": 0.393
+    }
+   ],
+   "source_name": "纸张_回正轻拍_snap.wav",
+   "spectral_centroid_hz": 5078,
+   "decay_s": 0.02
+  },
+  {
+   "id": "paper/unfurl",
+   "zh": "纸张揭角展开",
+   "cat": "paper",
+   "mode": "one",
+   "use": "展开、揭开",
+   "pack": "hq",
+   "file": "sounds/paper/unfurl.wav",
+   "dur": 0.667,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.655,
+     "lead": 0.256,
+     "peak_db": -3.0,
+     "gain": 0.398
+    }
+   ],
+   "source_name": "纸张_揭角展开_unfurl.wav",
+   "spectral_centroid_hz": 3841,
+   "decay_s": 0.04
+  },
+  {
+   "id": "camera/bolex-run-01",
+   "zh": "Bolex 胶片机运转 1（长）",
+   "cat": "camera",
+   "mode": "bed",
+   "use": "复古胶片段底噪、回忆、家庭录像感",
+   "pack": "retro-film",
+   "file": "sounds/camera/bolex-run-01.wav",
+   "dur": 23.417,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.02,
+     "to": 23.28,
+     "lead": 0.111,
+     "peak_db": 3.0,
+     "gain": 0.178
+    }
+   ],
+   "source_name": "Camera Sounds/BolexRun01.wav",
+   "spectral_centroid_hz": 5251,
+   "decay_s": 0.19
+  },
+  {
+   "id": "camera/bolex-run-02",
+   "zh": "Bolex 胶片机运转 2（长）",
+   "cat": "camera",
+   "mode": "bed",
+   "use": "复古胶片段底噪、回忆、家庭录像感",
+   "pack": "retro-film",
+   "file": "sounds/camera/bolex-run-02.wav",
+   "dur": 21.208,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.045,
+     "to": 20.715,
+     "lead": 0.11,
+     "peak_db": 1.8,
+     "gain": 0.203
+    }
+   ],
+   "source_name": "Camera Sounds/BolexRun02.wav",
+   "spectral_centroid_hz": 5370,
+   "decay_s": 6.4
+  },
+  {
+   "id": "camera/bolex-run-03",
+   "zh": "Bolex 胶片机运转 3",
+   "cat": "camera",
+   "mode": "one",
+   "use": "胶片机启动/停下",
+   "pack": "retro-film",
+   "file": "sounds/camera/bolex-run-03.wav",
+   "dur": 1.708,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.708,
+     "lead": 0.495,
+     "peak_db": 3.0,
+     "gain": 0.178
+    }
+   ],
+   "source_name": "Camera Sounds/BolexRun03.wav",
+   "spectral_centroid_hz": 5745,
+   "decay_s": 0.02
+  },
+  {
+   "id": "camera/scoopic-run-01",
+   "zh": "Scoopic 胶片机运转 1",
+   "cat": "camera",
+   "mode": "bed",
+   "use": "复古胶片段底噪、回忆、家庭录像感",
+   "pack": "retro-film",
+   "file": "sounds/camera/scoopic-run-01.wav",
+   "dur": 5.542,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 4.49,
+     "lead": 1.733,
+     "peak_db": 3.0,
+     "gain": 0.178
+    }
+   ],
+   "source_name": "Camera Sounds/ScoopicRun01.wav",
+   "spectral_centroid_hz": 5290,
+   "decay_s": 0.04
+  },
+  {
+   "id": "camera/scoopic-run-02",
+   "zh": "Scoopic 胶片机运转 2",
+   "cat": "camera",
+   "mode": "bed",
+   "use": "复古胶片段底噪、回忆、家庭录像感",
+   "pack": "retro-film",
+   "file": "sounds/camera/scoopic-run-02.wav",
+   "dur": 5.792,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 4.08,
+     "lead": 0.177,
+     "peak_db": 3.0,
+     "gain": 0.178
+    }
+   ],
+   "source_name": "Camera Sounds/ScoopicRun02.wav",
+   "spectral_centroid_hz": 5252,
+   "decay_s": 0.03
+  },
+  {
+   "id": "camera/shutter-click",
+   "zh": "相机快门",
+   "cat": "camera",
+   "mode": "one",
+   "use": "放大镜、照片入场",
+   "pack": "hq",
+   "file": "sounds/camera/shutter-click.wav",
+   "dur": 0.324,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.09,
+     "to": 0.324,
+     "lead": 0.055,
+     "peak_db": -4.7,
+     "gain": 0.43
+    }
+   ],
+   "source_name": "相机快门点击.wav",
+   "spectral_centroid_hz": 9275,
+   "decay_s": 0.02
+  },
+  {
+   "id": "camera/shutter-digital",
+   "zh": "数码快门",
+   "cat": "camera",
+   "mode": "takes",
+   "use": "截图、拍照、定格（几张连拍时轮换 take）",
+   "pack": "hq",
+   "file": "sounds/camera/shutter-digital.mp3",
+   "dur": 6.5,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.02,
+     "to": 0.22,
+     "lead": 0.017,
+     "peak_db": -9.2,
+     "gain": 0.728
+    },
+    {
+     "from": 1.1,
+     "to": 1.325,
+     "lead": 0.018,
+     "peak_db": -9.5,
+     "gain": 0.752
+    },
+    {
+     "from": 2.27,
+     "to": 2.465,
+     "lead": 0.029,
+     "peak_db": -5.3,
+     "gain": 0.463
+    },
+    {
+     "from": 3.35,
+     "to": 3.575,
+     "lead": 0.018,
+     "peak_db": -9.4,
+     "gain": 0.742
+    },
+    {
+     "from": 4.52,
+     "to": 4.83,
+     "lead": 0.152,
+     "peak_db": -4.3,
+     "gain": 0.413
+    },
+    {
+     "from": 5.715,
+     "to": 5.94,
+     "lead": 0.017,
+     "peak_db": -7.9,
+     "gain": 0.627
+    }
+   ],
+   "source_name": "Cam通信相机数码拍照快门04.mp3",
+   "spectral_centroid_hz": 7131,
+   "decay_s": 0.02
+  },
+  {
+   "id": "camera/shutter-hard",
+   "zh": "硬快门",
+   "cat": "camera",
+   "mode": "one",
+   "use": "定格、清零",
+   "pack": "hq",
+   "file": "sounds/camera/shutter-hard.wav",
+   "dur": 0.602,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.09,
+     "to": 0.602,
+     "lead": 0.029,
+     "peak_db": -0.2,
+     "gain": 0.257
+    }
+   ],
+   "source_name": "相机快门硬点击型.wav",
+   "spectral_centroid_hz": 7403,
+   "decay_s": 0.02
+  },
+  {
+   "id": "camera/shutter-old",
+   "zh": "旧相机快门",
+   "cat": "camera",
+   "mode": "one",
+   "use": "放大镜、照片入场",
+   "pack": "hq",
+   "file": "sounds/camera/shutter-old.wav",
+   "dur": 0.417,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0.005,
+     "to": 0.195,
+     "lead": 0.019,
+     "peak_db": -6.2,
+     "gain": 0.512
+    }
+   ],
+   "source_name": "旧相机快门点击型.wav",
+   "spectral_centroid_hz": 10894,
+   "decay_s": 0.03
+  },
+  {
+   "id": "camera/shutter-retro",
+   "zh": "复古相机快门",
+   "cat": "camera",
+   "mode": "takes",
+   "use": "定格、清零",
+   "pack": "hq",
+   "file": "sounds/camera/shutter-retro.wav",
+   "dur": 1.157,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 0.27,
+     "lead": 0.094,
+     "peak_db": 0.5,
+     "gain": 0.238
+    },
+    {
+     "from": 0.545,
+     "to": 0.72,
+     "lead": 0.014,
+     "peak_db": -18.7,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "复古相机快门.wav",
+   "spectral_centroid_hz": 5850,
+   "decay_s": 0.03
+  },
+  {
+   "id": "camera/super8-crank",
+   "zh": "Super8 摇柄",
+   "cat": "camera",
+   "mode": "takes",
+   "use": "摇一下、上胶片",
+   "pack": "retro-film",
+   "file": "sounds/camera/super8-crank.wav",
+   "dur": 1.667,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.045,
+     "to": 0.64,
+     "lead": 0.266,
+     "peak_db": -1.8,
+     "gain": 0.307
+    },
+    {
+     "from": 1.135,
+     "to": 1.245,
+     "lead": 0.015,
+     "peak_db": -20.5,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Camera Sounds/Super8Handle.wav",
+   "spectral_centroid_hz": 6540,
+   "decay_s": 0.03
+  },
+  {
+   "id": "camera/super8-run-01",
+   "zh": "Super8 运转 1",
+   "cat": "camera",
+   "mode": "bed",
+   "use": "复古胶片段底噪、回忆、家庭录像感",
+   "pack": "retro-film",
+   "file": "sounds/camera/super8-run-01.wav",
+   "dur": 8.083,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 7.85,
+     "lead": 0.022,
+     "peak_db": 0.2,
+     "gain": 0.245
+    }
+   ],
+   "source_name": "Camera Sounds/Super8Camera01.wav",
+   "spectral_centroid_hz": 6209,
+   "decay_s": 0.02
+  },
+  {
+   "id": "camera/super8-run-02",
+   "zh": "Super8 运转 2",
+   "cat": "camera",
+   "mode": "bed",
+   "use": "复古胶片段底噪、回忆、家庭录像感",
+   "pack": "retro-film",
+   "file": "sounds/camera/super8-run-02.wav",
+   "dur": 5.292,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.145,
+     "to": 5.145,
+     "lead": 0.013,
+     "peak_db": 0.0,
+     "gain": 0.25
+    }
+   ],
+   "source_name": "Camera Sounds/Super8Camera02.wav",
+   "spectral_centroid_hz": 6143,
+   "decay_s": 0.02
+  },
+  {
+   "id": "camera/super8-run-03",
+   "zh": "Super8 运转 3",
+   "cat": "camera",
+   "mode": "bed",
+   "use": "复古胶片段底噪、回忆、家庭录像感",
+   "pack": "retro-film",
+   "file": "sounds/camera/super8-run-03.wav",
+   "dur": 6.708,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.19,
+     "to": 6.425,
+     "lead": 0.041,
+     "peak_db": -1.3,
+     "gain": 0.291
+    }
+   ],
+   "source_name": "Camera Sounds/Super8Camera03.wav",
+   "spectral_centroid_hz": 6332,
+   "decay_s": 0.02
+  },
+  {
+   "id": "camera/super8-zoom-in",
+   "zh": "Super8 变焦推近",
+   "cat": "camera",
+   "mode": "bed",
+   "use": "镜头慢推/慢拉（复古）",
+   "pack": "retro-film",
+   "file": "sounds/camera/super8-zoom-in.wav",
+   "dur": 4.292,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 4.292,
+     "lead": 0.131,
+     "peak_db": -15.6,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Camera Sounds/Super8ZoomIn.wav",
+   "spectral_centroid_hz": 7755,
+   "decay_s": 0.01
+  },
+  {
+   "id": "camera/super8-zoom-out",
+   "zh": "Super8 变焦拉远",
+   "cat": "camera",
+   "mode": "bed",
+   "use": "镜头慢推/慢拉（复古）",
+   "pack": "retro-film",
+   "file": "sounds/camera/super8-zoom-out.wav",
+   "dur": 4.25,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 4.25,
+     "lead": 0.045,
+     "peak_db": -16.1,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "Camera Sounds/Super8ZoomOut.wav",
+   "spectral_centroid_hz": 7082,
+   "decay_s": 0.08
+  },
+  {
+   "id": "camera/underwater-01",
+   "zh": "水下相机 1",
+   "cat": "camera",
+   "mode": "one",
+   "use": "闷一点的快门、隔着一层的定格",
+   "pack": "retro-film",
+   "file": "sounds/camera/underwater-01.wav",
+   "dur": 1.292,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.292,
+     "lead": 0.101,
+     "peak_db": -11.8,
+     "gain": 0.98
+    }
+   ],
+   "source_name": "Camera Sounds/UnderwaterCamera.wav",
+   "spectral_centroid_hz": 910,
+   "decay_s": 0.18
+  },
+  {
+   "id": "camera/underwater-02",
+   "zh": "水下相机 2",
+   "cat": "camera",
+   "mode": "one",
+   "use": "闷一点的快门、隔着一层的定格",
+   "pack": "retro-film",
+   "file": "sounds/camera/underwater-02.wav",
+   "dur": 0.917,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.917,
+     "lead": 0.238,
+     "peak_db": -8.2,
+     "gain": 0.646
+    }
+   ],
+   "source_name": "Camera Sounds/UnderwaterCamera2.wav",
+   "spectral_centroid_hz": 959,
+   "decay_s": 0.13
+  },
+  {
+   "id": "camera/vhs-cassette",
+   "zh": "VHS 磁带",
+   "cat": "camera",
+   "mode": "one",
+   "use": "回忆段开场、倒带、复古录像",
+   "pack": "hq",
+   "file": "sounds/camera/vhs-cassette.wav",
+   "dur": 2.175,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.065,
+     "to": 2.175,
+     "lead": 0.163,
+     "peak_db": 0.7,
+     "gain": 0.231
+    }
+   ],
+   "source_name": "SFX018_VHS磁带_VHS_Cassette.wav",
+   "spectral_centroid_hz": 5407,
+   "decay_s": 0.04
+  },
+  {
+   "id": "ui/appstore-done",
+   "zh": "App Store 下载完成",
+   "cat": "ui",
+   "mode": "one",
+   "use": "下载/安装完成",
+   "pack": "zimu",
+   "file": "sounds/ui/appstore-done.m4a",
+   "dur": 1.415,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.835,
+     "lead": 0.011,
+     "peak_db": -11.1,
+     "gain": 0.802
+    }
+   ],
+   "source_name": "手机提示音/app store下载提示音.m4a",
+   "spectral_centroid_hz": 3889,
+   "decay_s": 0.07
+  },
+  {
+   "id": "ui/correct",
+   "zh": "正确",
+   "cat": "ui",
+   "mode": "one",
+   "use": "答对、打勾",
+   "pack": "zimu",
+   "file": "sounds/ui/correct.mp3",
+   "dur": 0.319,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.319,
+     "lead": 0.013,
+     "peak_db": -2.8,
+     "gain": 0.308
+    }
+   ],
+   "source_name": "正确.mp3",
+   "spectral_centroid_hz": 1532,
+   "decay_s": 0.12
+  },
+  {
+   "id": "ui/ding",
+   "zh": "叮~",
+   "cat": "ui",
+   "mode": "one",
+   "use": "灵光一现、重点出现",
+   "pack": "zimu",
+   "file": "sounds/ui/ding.mp3",
+   "dur": 0.384,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0.01,
+     "to": 0.384,
+     "lead": 0.015,
+     "peak_db": -3.0,
+     "gain": 0.316
+    }
+   ],
+   "source_name": "叮~.mp3",
+   "spectral_centroid_hz": 4402,
+   "decay_s": 0.32
+  },
+  {
+   "id": "ui/done",
+   "zh": "完成提示音",
+   "cat": "ui",
+   "mode": "takes",
+   "use": "任务完成、进度到 100%",
+   "pack": "zimu",
+   "file": "sounds/ui/done.wav",
+   "dur": 3.061,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.06,
+     "to": 0.45,
+     "lead": 0.011,
+     "peak_db": -29.8,
+     "gain": 1.0
+    },
+    {
+     "from": 1.42,
+     "to": 2.455,
+     "lead": 0.013,
+     "peak_db": -2.9,
+     "gain": 0.313
+    }
+   ],
+   "source_name": "手机提示音/完成提示音.wav",
+   "spectral_centroid_hz": 316,
+   "decay_s": 0.37
+  },
+  {
+   "id": "ui/intro-beep",
+   "zh": "开头滴声",
+   "cat": "ui",
+   "mode": "one",
+   "use": "视频第一帧、提示开始",
+   "pack": "zimu",
+   "file": "sounds/ui/intro-beep.mp3",
+   "dur": 0.261,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.045,
+     "to": 0.24,
+     "lead": 0.03,
+     "peak_db": -15.8,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "视频开头滴声-1.mp3",
+   "spectral_centroid_hz": 3992,
+   "decay_s": 0.07
+  },
+  {
+   "id": "ui/ios-send",
+   "zh": "iOS 发消息",
+   "cat": "ui",
+   "mode": "one",
+   "use": "聊天气泡发出",
+   "pack": "zimu",
+   "file": "sounds/ui/ios-send.mp3",
+   "dur": 0.504,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.115,
+     "to": 0.504,
+     "lead": 0.144,
+     "peak_db": -6.8,
+     "gain": 0.49
+    }
+   ],
+   "source_name": "手机提示音/ios发消息.mp3",
+   "spectral_centroid_hz": 799,
+   "decay_s": 0.13
+  },
+  {
+   "id": "ui/phone-notify",
+   "zh": "手机提示音",
+   "cat": "ui",
+   "mode": "one",
+   "use": "消息来了、通知",
+   "pack": "zimu",
+   "file": "sounds/ui/phone-notify.mp3",
+   "dur": 0.813,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.22,
+     "to": 0.64,
+     "lead": 0.015,
+     "peak_db": -4.7,
+     "gain": 0.383
+    }
+   ],
+   "source_name": "手机提示音/手机提示音1.mp3",
+   "spectral_centroid_hz": 938,
+   "decay_s": 0.13
+  },
+  {
+   "id": "ui/pop",
+   "zh": "消息弹出",
+   "cat": "ui",
+   "mode": "one",
+   "use": "标签、胶囊短词、气泡弹出",
+   "pack": "hq",
+   "file": "sounds/ui/pop.mp3",
+   "dur": 0.384,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.035,
+     "to": 0.28,
+     "lead": 0.021,
+     "peak_db": 2.2,
+     "gain": 0.174
+    }
+   ],
+   "source_name": "UI界面消息弹出音效素材.mp3",
+   "spectral_centroid_hz": 5624,
+   "decay_s": 0.02
+  },
+  {
+   "id": "ui/positive-01",
+   "zh": "手机 UI 阳性 1",
+   "cat": "ui",
+   "mode": "takes",
+   "use": "打勾、对的",
+   "pack": "hq",
+   "file": "sounds/ui/positive-01.mp3",
+   "dur": 4.0,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.0,
+     "to": 0.28,
+     "lead": 0.018,
+     "peak_db": -2.5,
+     "gain": 0.3
+    },
+    {
+     "from": 1.0,
+     "to": 1.275,
+     "lead": 0.017,
+     "peak_db": -4.2,
+     "gain": 0.363
+    },
+    {
+     "from": 2.005,
+     "to": 2.28,
+     "lead": 0.013,
+     "peak_db": -3.3,
+     "gain": 0.328
+    },
+    {
+     "from": 3.005,
+     "to": 3.28,
+     "lead": 0.013,
+     "peak_db": -7.4,
+     "gain": 0.527
+    }
+   ],
+   "source_name": "手机UI阳性01.mp3",
+   "spectral_centroid_hz": 5021,
+   "decay_s": 0.03
+  },
+  {
+   "id": "ui/positive-02",
+   "zh": "手机 UI 阳性 2",
+   "cat": "ui",
+   "mode": "takes",
+   "use": "打勾、对的",
+   "pack": "hq",
+   "file": "sounds/ui/positive-02.mp3",
+   "dur": 3.796,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0.0,
+     "to": 0.195,
+     "lead": 0.011,
+     "peak_db": 0.7,
+     "gain": 0.206
+    },
+    {
+     "from": 1.21,
+     "to": 1.405,
+     "lead": 0.013,
+     "peak_db": -5.5,
+     "gain": 0.421
+    },
+    {
+     "from": 2.355,
+     "to": 2.555,
+     "lead": 0.015,
+     "peak_db": -2.5,
+     "gain": 0.297
+    },
+    {
+     "from": 3.445,
+     "to": 3.645,
+     "lead": 0.015,
+     "peak_db": -4.5,
+     "gain": 0.376
+    }
+   ],
+   "source_name": "手机UI阳性02.mp3",
+   "spectral_centroid_hz": 4615,
+   "decay_s": 0.04
+  },
+  {
+   "id": "ui/positive-03",
+   "zh": "手机 UI 阳性 3",
+   "cat": "ui",
+   "mode": "takes",
+   "use": "打勾、对的",
+   "pack": "hq",
+   "file": "sounds/ui/positive-03.mp3",
+   "dur": 5.636,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.01,
+     "to": 0.44,
+     "lead": 0.016,
+     "peak_db": 1.2,
+     "gain": 0.195
+    },
+    {
+     "from": 1.485,
+     "to": 1.9,
+     "lead": 0.013,
+     "peak_db": -3.3,
+     "gain": 0.329
+    },
+    {
+     "from": 3.175,
+     "to": 3.53,
+     "lead": 0.015,
+     "peak_db": -2.6,
+     "gain": 0.301
+    },
+    {
+     "from": 4.77,
+     "to": 5.11,
+     "lead": 0.015,
+     "peak_db": -9.3,
+     "gain": 0.65
+    }
+   ],
+   "source_name": "手机UI阳性03.mp3",
+   "spectral_centroid_hz": 4647,
+   "decay_s": 0.15
+  },
+  {
+   "id": "ui/slide-unlock",
+   "zh": "滑动解锁",
+   "cat": "ui",
+   "mode": "one",
+   "use": "面板/卡片侧滑进来",
+   "pack": "hq",
+   "file": "sounds/ui/slide-unlock.mp3",
+   "dur": 0.48,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.045,
+     "to": 0.375,
+     "lead": 0.084,
+     "peak_db": 2.5,
+     "gain": 0.169
+    }
+   ],
+   "source_name": "UI滑动解锁打开侧滑音效.mp3",
+   "spectral_centroid_hz": 6837,
+   "decay_s": 0.02
+  },
+  {
+   "id": "ui/switch-01",
+   "zh": "切换 1",
+   "cat": "ui",
+   "mode": "one",
+   "use": "选项切换、页签切换",
+   "pack": "zimu",
+   "file": "sounds/ui/switch-01.mp3",
+   "dur": 0.705,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.065,
+     "to": 0.34,
+     "lead": 0.045,
+     "peak_db": -1.7,
+     "gain": 0.273
+    }
+   ],
+   "source_name": "切换/切换音效1.mp3",
+   "spectral_centroid_hz": 2427,
+   "decay_s": 0.06
+  },
+  {
+   "id": "ui/switch-02",
+   "zh": "切换 2",
+   "cat": "ui",
+   "mode": "one",
+   "use": "选项切换、页签切换",
+   "pack": "zimu",
+   "file": "sounds/ui/switch-02.mp3",
+   "dur": 0.731,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.065,
+     "to": 0.55,
+     "lead": 0.102,
+     "peak_db": -7.4,
+     "gain": 0.524
+    }
+   ],
+   "source_name": "切换/切换音效2.mp3",
+   "spectral_centroid_hz": 2806,
+   "decay_s": 0.03
+  },
+  {
+   "id": "ui/switch-03",
+   "zh": "切换 3",
+   "cat": "ui",
+   "mode": "one",
+   "use": "选项切换、页签切换",
+   "pack": "zimu",
+   "file": "sounds/ui/switch-03.mp3",
+   "dur": 0.94,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.06,
+     "to": 0.8,
+     "lead": 0.255,
+     "peak_db": -4.4,
+     "gain": 0.372
+    }
+   ],
+   "source_name": "切换/切换音效3.mp3",
+   "spectral_centroid_hz": 2818,
+   "decay_s": 0.03
+  },
+  {
+   "id": "ui/tech-beep",
+   "zh": "科技嘟",
+   "cat": "ui",
+   "mode": "one",
+   "use": "小数字飘出（-20）、扫描",
+   "pack": "hq",
+   "file": "sounds/ui/tech-beep.mp3",
+   "dur": 0.312,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 0.26,
+     "lead": 0.02,
+     "peak_db": 1.9,
+     "gain": 0.18
+    }
+   ],
+   "source_name": "高科技UI鼠标滑动嘟的音效素材.mp3",
+   "spectral_centroid_hz": 4004,
+   "decay_s": 0.01
+  },
+  {
+   "id": "ui/wrong",
+   "zh": "错误",
+   "cat": "ui",
+   "mode": "one",
+   "use": "答错、打叉",
+   "pack": "zimu",
+   "file": "sounds/ui/wrong.mp3",
+   "dur": 0.366,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.115,
+     "to": 0.366,
+     "lead": 0.014,
+     "peak_db": -3.7,
+     "gain": 0.342
+    }
+   ],
+   "source_name": "错误.mp3",
+   "spectral_centroid_hz": 1574,
+   "decay_s": 0.07
+  },
+  {
+   "id": "hit/boom-low",
+   "zh": "低音咚",
+   "cat": "hit",
+   "mode": "one",
+   "use": "关键判词大字砸下、一组褪色",
+   "pack": "hq",
+   "file": "sounds/hit/boom-low.mp3",
+   "dur": 4.0,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.005,
+     "to": 2.045,
+     "lead": 0.128,
+     "peak_db": -1.6,
+     "gain": 0.427
+    }
+   ],
+   "source_name": "低音咚.mp3",
+   "spectral_centroid_hz": 215,
+   "decay_s": 0.32
+  },
+  {
+   "id": "hit/dengdeng-01",
+   "zh": "噔噔 1（很响）",
+   "cat": "hit",
+   "mode": "one",
+   "use": "揭晓、登场",
+   "pack": "zimu",
+   "file": "sounds/hit/dengdeng-01.mp3",
+   "dur": 0.47,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.035,
+     "to": 0.435,
+     "lead": 0.018,
+     "peak_db": 3.4,
+     "gain": 0.24
+    }
+   ],
+   "source_name": "蹬蹬1.mp3",
+   "spectral_centroid_hz": 1351,
+   "decay_s": 0.17
+  },
+  {
+   "id": "hit/dengdeng-02",
+   "zh": "噔噔 2",
+   "cat": "hit",
+   "mode": "one",
+   "use": "揭晓、登场",
+   "pack": "zimu",
+   "file": "sounds/hit/dengdeng-02.mp3",
+   "dur": 1.75,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.045,
+     "to": 1.62,
+     "lead": 0.023,
+     "peak_db": -15.6,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "噔噔2.mp3",
+   "spectral_centroid_hz": 507,
+   "decay_s": 0.61
+  },
+  {
+   "id": "hit/drum",
+   "zh": "鼓声",
+   "cat": "hit",
+   "mode": "one",
+   "use": "登场、宣布、重点",
+   "pack": "zimu",
+   "file": "sounds/hit/drum.mp3",
+   "dur": 2.091,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.22,
+     "to": 2.091,
+     "lead": 0.012,
+     "peak_db": 1.0,
+     "gain": 0.315
+    }
+   ],
+   "source_name": "鼓声.mp3",
+   "spectral_centroid_hz": 695,
+   "decay_s": 0.25
+  },
+  {
+   "id": "hit/gong",
+   "zh": "锣",
+   "cat": "hit",
+   "mode": "one",
+   "use": "开场、宣布、国风重点",
+   "pack": "zimu",
+   "file": "sounds/hit/gong.mp3",
+   "dur": 2.429,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 2.429,
+     "lead": 0.032,
+     "peak_db": 3.0,
+     "gain": 0.252
+    }
+   ],
+   "source_name": "中式/锣.mp3",
+   "spectral_centroid_hz": 2154,
+   "decay_s": 1.63
+  },
+  {
+   "id": "hit/jp-dengdeng-01",
+   "zh": "日系噔噔 1",
+   "cat": "hit",
+   "mode": "one",
+   "use": "日系揭晓",
+   "pack": "zimu",
+   "file": "sounds/hit/jp-dengdeng-01.mp3",
+   "dur": 0.575,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 0.575,
+     "lead": 0.02,
+     "peak_db": 1.9,
+     "gain": 0.283
+    }
+   ],
+   "source_name": "日系/日系噔噔1.mp3",
+   "spectral_centroid_hz": 4105,
+   "decay_s": 0.11
+  },
+  {
+   "id": "hit/jp-dengdeng-02",
+   "zh": "日系噔噔 2（很响）",
+   "cat": "hit",
+   "mode": "one",
+   "use": "日系揭晓",
+   "pack": "zimu",
+   "file": "sounds/hit/jp-dengdeng-02.mp3",
+   "dur": 0.967,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 0.967,
+     "lead": 0.037,
+     "peak_db": 3.5,
+     "gain": 0.237
+    }
+   ],
+   "source_name": "日系/日系噔噔2.mp3",
+   "spectral_centroid_hz": 2521,
+   "decay_s": 0.53
+  },
+  {
+   "id": "hit/jp-emphasis",
+   "zh": "日系强调",
+   "cat": "hit",
+   "mode": "one",
+   "use": "日系综艺重点字",
+   "pack": "zimu",
+   "file": "sounds/hit/jp-emphasis.mp3",
+   "dur": 1.593,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.05,
+     "to": 1.593,
+     "lead": 0.017,
+     "peak_db": 3.8,
+     "gain": 0.23
+    }
+   ],
+   "source_name": "日系/日系强调1.mp3",
+   "spectral_centroid_hz": 2265,
+   "decay_s": 0.3
+  },
+  {
+   "id": "hit/jp-tsuzumi",
+   "zh": "日本小鼓",
+   "cat": "hit",
+   "mode": "one",
+   "use": "日系强调、亮相",
+   "pack": "zimu",
+   "file": "sounds/hit/jp-tsuzumi.mp3",
+   "dur": 0.888,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.065,
+     "to": 0.67,
+     "lead": 0.015,
+     "peak_db": 0.9,
+     "gain": 0.321
+    }
+   ],
+   "source_name": "日系/日本小鼓(2).mp3",
+   "spectral_centroid_hz": 1584,
+   "decay_s": 0.14
+  },
+  {
+   "id": "hit/jp-tsuzumi-don",
+   "zh": "日本小鼓 咚",
+   "cat": "hit",
+   "mode": "one",
+   "use": "日系强调",
+   "pack": "zimu",
+   "file": "sounds/hit/jp-tsuzumi-don.mp3",
+   "dur": 1.103,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.42,
+     "to": 0.895,
+     "lead": 0.018,
+     "peak_db": 0.3,
+     "gain": 0.343
+    }
+   ],
+   "source_name": "日系/日本小鼓咚音效 -  - 2021-09-18 08-48-52.mp3",
+   "spectral_centroid_hz": 1469,
+   "decay_s": 0.14
+  },
+  {
+   "id": "hit/jp-tsuzumi-fast",
+   "zh": "日本小鼓（快）",
+   "cat": "hit",
+   "mode": "one",
+   "use": "日系强调、亮相",
+   "pack": "zimu",
+   "file": "sounds/hit/jp-tsuzumi-fast.mp3",
+   "dur": 0.888,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.065,
+     "to": 0.605,
+     "lead": 0.017,
+     "peak_db": 1.9,
+     "gain": 0.285
+    }
+   ],
+   "source_name": "日系/日本小鼓(2快).mp3",
+   "spectral_centroid_hz": 1569,
+   "decay_s": 0.14
+  },
+  {
+   "id": "hit/muyu",
+   "zh": "木鱼",
+   "cat": "hit",
+   "mode": "one",
+   "use": "一下一下点重点、佛系",
+   "pack": "zimu",
+   "file": "sounds/hit/muyu.mp3",
+   "dur": 0.287,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.04,
+     "to": 0.235,
+     "lead": 0.013,
+     "peak_db": -0.3,
+     "gain": 0.369
+    }
+   ],
+   "source_name": "木鱼声.mp3",
+   "spectral_centroid_hz": 1513,
+   "decay_s": 0.06
+  },
+  {
+   "id": "hit/pulse-short",
+   "zh": "短脉冲",
+   "cat": "hit",
+   "mode": "one",
+   "use": "科技感小强调、信号、标记出现",
+   "pack": "hq",
+   "file": "sounds/hit/pulse-short.wav",
+   "dur": 0.54,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.01,
+     "to": 0.54,
+     "lead": 0.091,
+     "peak_db": -4.5,
+     "gain": 0.593
+    }
+   ],
+   "source_name": "SFX021_Mapal_短脉冲_Mapal.wav",
+   "spectral_centroid_hz": 9229,
+   "decay_s": 0.02
+  },
+  {
+   "id": "hit/slap-hand",
+   "zh": "拍打",
+   "cat": "hit",
+   "mode": "one",
+   "use": "拍桌、敲黑板、打脸",
+   "pack": "zimu",
+   "file": "sounds/hit/slap-hand.wav",
+   "dur": 2.744,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 1.44,
+     "to": 1.65,
+     "lead": 0.026,
+     "peak_db": -0.0,
+     "gain": 0.355
+    }
+   ],
+   "source_name": "拍打.wav",
+   "spectral_centroid_hz": 3277,
+   "decay_s": 0.03
+  },
+  {
+   "id": "hit/suspense-sting",
+   "zh": "悬疑开场",
+   "cat": "hit",
+   "mode": "one",
+   "use": "悬念、反转前一秒",
+   "pack": "zimu",
+   "file": "sounds/hit/suspense-sting.mp3",
+   "dur": 3.71,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0.45,
+     "to": 3.705,
+     "lead": 0.016,
+     "peak_db": -0.2,
+     "gain": 0.362
+    }
+   ],
+   "source_name": "悬疑开场.mp3",
+   "spectral_centroid_hz": 2208,
+   "decay_s": 1.2
+  },
+  {
+   "id": "motion/pan",
+   "zh": "平移",
+   "cat": "motion",
+   "mode": "one",
+   "use": "镜头横移、竖扫、滚动条",
+   "pack": "hq",
+   "file": "sounds/motion/pan.wav",
+   "dur": 0.644,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 0.644,
+     "lead": 0.123,
+     "peak_db": -2.0,
+     "gain": 0.177
+    }
+   ],
+   "source_name": "平移.wav",
+   "spectral_centroid_hz": 1529,
+   "decay_s": 0.17
+  },
+  {
+   "id": "motion/roulette",
+   "zh": "转盘游戏",
+   "cat": "motion",
+   "mode": "bed",
+   "use": "抽奖、转盘、随机选择",
+   "pack": "zimu",
+   "file": "sounds/motion/roulette.mp3",
+   "dur": 7.785,
+   "feel": "中频·拖尾",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 7.785,
+     "lead": 0.078,
+     "peak_db": -3.6,
+     "gain": 0.214
+    }
+   ],
+   "source_name": "转盘游戏.mp3",
+   "spectral_centroid_hz": 3717,
+   "decay_s": 5.09
+  },
+  {
+   "id": "motion/variety-rise",
+   "zh": "综艺上升",
+   "cat": "motion",
+   "mode": "one",
+   "use": "数字往上涨、抬高、站起来",
+   "pack": "hq",
+   "file": "sounds/motion/variety-rise.mp3",
+   "dur": 2.011,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.345,
+     "to": 2.011,
+     "lead": 1.17,
+     "peak_db": -7.6,
+     "gain": 0.338
+    }
+   ],
+   "source_name": "综艺上升.mp3",
+   "spectral_centroid_hz": 3167,
+   "decay_s": 0.05
+  },
+  {
+   "id": "motion/wheel-spin",
+   "zh": "轮转",
+   "cat": "motion",
+   "mode": "one",
+   "use": "数字滚动、转盘、里程表",
+   "pack": "hq",
+   "file": "sounds/motion/wheel-spin.wav",
+   "dur": 0.288,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 0.288,
+     "lead": 0.013,
+     "peak_db": -4.8,
+     "gain": 0.245
+    }
+   ],
+   "source_name": "SFX002_轮转音效_Wheel_FX.wav",
+   "spectral_centroid_hz": 9141,
+   "decay_s": 0.15
+  },
+  {
+   "id": "motion/zoom",
+   "zh": "放大缩小",
+   "cat": "motion",
+   "mode": "one",
+   "use": "镜头推近/拉远",
+   "pack": "hq",
+   "file": "sounds/motion/zoom.wav",
+   "dur": 0.779,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.04,
+     "to": 0.75,
+     "lead": 0.208,
+     "peak_db": 1.7,
+     "gain": 0.117
+    }
+   ],
+   "source_name": "放大缩小.wav",
+   "spectral_centroid_hz": 1294,
+   "decay_s": 0.15
+  },
+  {
+   "id": "mech/chalk-line",
+   "zh": "粉笔线",
+   "cat": "mech",
+   "mode": "one",
+   "use": "荧光笔刷出、手绘圈、划线",
+   "pack": "hq",
+   "file": "sounds/mech/chalk-line.wav",
+   "dur": 1.064,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 0.35,
+     "lead": 0.012,
+     "peak_db": 2.8,
+     "gain": 0.145
+    }
+   ],
+   "source_name": "粉笔线声音.wav",
+   "spectral_centroid_hz": 8334,
+   "decay_s": 0.25
+  },
+  {
+   "id": "mech/chalk-scribble",
+   "zh": "粉笔画画",
+   "cat": "mech",
+   "mode": "one",
+   "use": "英文手写、签名、涂鸦",
+   "pack": "hq",
+   "file": "sounds/mech/chalk-scribble.wav",
+   "dur": 0.614,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 0.614,
+     "lead": 0.01,
+     "peak_db": -9.3,
+     "gain": 0.581
+    }
+   ],
+   "source_name": "其他粉笔画画-YS070521.wav",
+   "spectral_centroid_hz": 4139,
+   "decay_s": 0.59
+  },
+  {
+   "id": "mech/gear-02",
+   "zh": "齿轮",
+   "cat": "mech",
+   "mode": "one",
+   "use": "机械、咬合",
+   "pack": "hq",
+   "file": "sounds/mech/gear-02.mp3",
+   "dur": 0.444,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.01,
+     "to": 0.425,
+     "lead": 0.018,
+     "peak_db": 1.7,
+     "gain": 0.164
+    }
+   ],
+   "source_name": "齿轮2.mp3",
+   "spectral_centroid_hz": 10742,
+   "decay_s": 0.16
+  },
+  {
+   "id": "mech/gear-bike",
+   "zh": "自行车齿轮",
+   "cat": "mech",
+   "mode": "one",
+   "use": "机械转动、流程开始转",
+   "pack": "hq",
+   "file": "sounds/mech/gear-bike.wav",
+   "dur": 1.3,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.02,
+     "to": 1.3,
+     "lead": 0.035,
+     "peak_db": -13.0,
+     "gain": 0.889
+    }
+   ],
+   "source_name": "SFX012_齿轮_Bike_Wheel.wav",
+   "spectral_centroid_hz": 5675,
+   "decay_s": 0.05
+  },
+  {
+   "id": "mech/gear-lock",
+   "zh": "齿轮金属锁",
+   "cat": "mech",
+   "mode": "one",
+   "use": "卡进格子、锁定",
+   "pack": "hq",
+   "file": "sounds/mech/gear-lock.wav",
+   "dur": 1.064,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 0.395,
+     "lead": 0.026,
+     "peak_db": 1.8,
+     "gain": 0.162
+    }
+   ],
+   "source_name": "齿轮金属锁声音-.wav",
+   "spectral_centroid_hz": 3451,
+   "decay_s": 0.04
+  },
+  {
+   "id": "mech/gear-lock-b",
+   "zh": "齿轮金属锁 B",
+   "cat": "mech",
+   "mode": "one",
+   "use": "卡进格子（和 A 轮换）",
+   "pack": "hq",
+   "file": "sounds/mech/gear-lock-b.wav",
+   "dur": 1.099,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 0.395,
+     "lead": 0.026,
+     "peak_db": 1.9,
+     "gain": 0.16
+    }
+   ],
+   "source_name": "齿轮金属锁声音..wav",
+   "spectral_centroid_hz": 2949,
+   "decay_s": 0.04
+  },
+  {
+   "id": "mech/keyboard",
+   "zh": "机械键盘",
+   "cat": "mech",
+   "mode": "loop",
+   "use": "电脑打字、输入框出字",
+   "pack": "zimu",
+   "file": "sounds/mech/keyboard.mp3",
+   "dur": 3.814,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0.01,
+     "to": 3.775,
+     "lead": 0.106,
+     "peak_db": 1.7,
+     "gain": 0.164
+    }
+   ],
+   "source_name": "机械键盘打字_791.mp3",
+   "spectral_centroid_hz": 7307,
+   "decay_s": 0.06
+  },
+  {
+   "id": "mech/pen-writing",
+   "zh": "写字",
+   "cat": "mech",
+   "mode": "loop",
+   "use": "手写字逐笔出现",
+   "pack": "zimu",
+   "file": "sounds/mech/pen-writing.mp3",
+   "dur": 12.585,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.28,
+     "to": 12.455,
+     "lead": 0.032,
+     "peak_db": -5.6,
+     "gain": 0.382
+    }
+   ],
+   "source_name": "写字声音.mp3",
+   "spectral_centroid_hz": 4640,
+   "decay_s": 0.04
+  },
+  {
+   "id": "mech/pendulum",
+   "zh": "钟摆",
+   "cat": "mech",
+   "mode": "bed",
+   "use": "时间流逝、等待、犹豫",
+   "pack": "zimu",
+   "file": "sounds/mech/pendulum.mp3",
+   "dur": 63.113,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.365,
+     "to": 59.53,
+     "lead": 0.034,
+     "peak_db": 2.1,
+     "gain": 0.156
+    }
+   ],
+   "source_name": "钟摆.mp3",
+   "spectral_centroid_hz": 6698,
+   "decay_s": 0.02
+  },
+  {
+   "id": "mech/second-tick",
+   "zh": "秒针",
+   "cat": "mech",
+   "mode": "one",
+   "use": "一秒一下的计时",
+   "pack": "zimu",
+   "file": "sounds/mech/second-tick.mp3",
+   "dur": 0.209,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.02,
+     "to": 0.209,
+     "lead": 0.021,
+     "peak_db": 1.5,
+     "gain": 0.167
+    }
+   ],
+   "source_name": "秒针声音.mp3",
+   "spectral_centroid_hz": 4847,
+   "decay_s": 0.06
+  },
+  {
+   "id": "mech/typewriter-01",
+   "zh": "打字机（慢）",
+   "cat": "mech",
+   "mode": "loop",
+   "use": "打字机逐字出现",
+   "pack": "hq",
+   "file": "sounds/mech/typewriter-01.mp3",
+   "dur": 7.225,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.065,
+     "to": 5.5,
+     "lead": 0.03,
+     "peak_db": -3.7,
+     "gain": 0.306
+    }
+   ],
+   "source_name": "Type打字机打字机酿造年份打字.mp3",
+   "spectral_centroid_hz": 6395,
+   "decay_s": 0.02
+  },
+  {
+   "id": "mech/typewriter-02",
+   "zh": "打字机（快）",
+   "cat": "mech",
+   "mode": "loop",
+   "use": "打字机逐字出现",
+   "pack": "hq",
+   "file": "sounds/mech/typewriter-02.mp3",
+   "dur": 4.432,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0,
+     "to": 4.2,
+     "lead": 0.031,
+     "peak_db": -3.6,
+     "gain": 0.301
+    }
+   ],
+   "source_name": "Type通信打字机打字机复古打字.mp3",
+   "spectral_centroid_hz": 6142,
+   "decay_s": 0.03
+  },
+  {
+   "id": "mech/watch-tick",
+   "zh": "手表滴答",
+   "cat": "mech",
+   "mode": "bed",
+   "use": "倒计时、等待、时间流逝",
+   "pack": "zimu",
+   "file": "sounds/mech/watch-tick.mp3",
+   "dur": 58.489,
+   "feel": "明亮·干脆",
+   "takes": [
+    {
+     "from": 0.05,
+     "to": 53.86,
+     "lead": 0.197,
+     "peak_db": -13.6,
+     "gain": 0.955
+    }
+   ],
+   "source_name": "手表滴答声.mp3",
+   "spectral_centroid_hz": 9427,
+   "decay_s": 0.02
+  },
+  {
+   "id": "mech/windup",
+   "zh": "快速上发条",
+   "cat": "mech",
+   "mode": "takes",
+   "use": "抽风乱抖、蓄力",
+   "pack": "hq",
+   "file": "sounds/mech/windup.mp3",
+   "dur": 6.428,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.01,
+     "to": 0.895,
+     "lead": 0.121,
+     "peak_db": -4.0,
+     "gain": 0.316
+    },
+    {
+     "from": 1.445,
+     "to": 2.66,
+     "lead": 0.179,
+     "peak_db": -2.6,
+     "gain": 0.27
+    },
+    {
+     "from": 3.105,
+     "to": 4.15,
+     "lead": 0.114,
+     "peak_db": -2.0,
+     "gain": 0.252
+    },
+    {
+     "from": 4.4,
+     "to": 4.51,
+     "lead": 0.008,
+     "peak_db": -28.4,
+     "gain": 1.0
+    },
+    {
+     "from": 4.695,
+     "to": 5.875,
+     "lead": 0.013,
+     "peak_db": -6.6,
+     "gain": 0.425
+    }
+   ],
+   "source_name": "快速上发条音效动画音效UI交互游戏音效.mp3",
+   "spectral_centroid_hz": 4878,
+   "decay_s": 0.02
+  },
+  {
+   "id": "money/cash-register",
+   "zh": "收银机",
+   "cat": "money",
+   "mode": "one",
+   "use": "赚钱、金币、积分",
+   "pack": "hq",
+   "file": "sounds/money/cash-register.mp3",
+   "dur": 2.252,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.085,
+     "to": 1.45,
+     "lead": 0.047,
+     "peak_db": -2.0,
+     "gain": 0.353
+    }
+   ],
+   "source_name": "收银机.mp3",
+   "spectral_centroid_hz": 6202,
+   "decay_s": 0.21
+  },
+  {
+   "id": "money/coin-drop",
+   "zh": "金币掉落",
+   "cat": "money",
+   "mode": "one",
+   "use": "金币、收益到账",
+   "pack": "zimu",
+   "file": "sounds/money/coin-drop.mp3",
+   "dur": 1.282,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.02,
+     "to": 1.17,
+     "lead": 0.284,
+     "peak_db": -1.8,
+     "gain": 0.347
+    }
+   ],
+   "source_name": "金币掉落.mp3",
+   "spectral_centroid_hz": 7036,
+   "decay_s": 0.33
+  },
+  {
+   "id": "money/money-hit",
+   "zh": "金钱强调音",
+   "cat": "money",
+   "mode": "one",
+   "use": "金额/收入数字砸出来",
+   "pack": "hq",
+   "file": "sounds/money/money-hit.wav",
+   "dur": 2.546,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.045,
+     "to": 2.27,
+     "lead": 0.465,
+     "peak_db": -3.2,
+     "gain": 0.409
+    }
+   ],
+   "source_name": "SFX009_金钱强调音_Money_hit.wav",
+   "spectral_centroid_hz": 3508,
+   "decay_s": 1.33
+  },
+  {
+   "id": "comic/huh",
+   "zh": "嗯？？",
+   "cat": "comic",
+   "mode": "one",
+   "use": "疑问、反问、不对劲",
+   "pack": "zimu",
+   "file": "sounds/comic/huh.mp3",
+   "dur": 1.097,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.055,
+     "to": 0.61,
+     "lead": 0.03,
+     "peak_db": -5.0,
+     "gain": 0.499
+    }
+   ],
+   "source_name": "嗯？？.mp3",
+   "spectral_centroid_hz": 1424,
+   "decay_s": 0.36
+  },
+  {
+   "id": "comic/jp-yoo",
+   "zh": "日本 唷哦",
+   "cat": "comic",
+   "mode": "one",
+   "use": "日系综艺亮相",
+   "pack": "zimu",
+   "file": "sounds/comic/jp-yoo.mp3",
+   "dur": 2.56,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0.01,
+     "to": 2.47,
+     "lead": 0.026,
+     "peak_db": -0.9,
+     "gain": 0.312
+    }
+   ],
+   "source_name": "日系/日本唷哦.mp3",
+   "spectral_centroid_hz": 2227,
+   "decay_s": 1.78
+  },
+  {
+   "id": "comic/opera-a",
+   "zh": "戏曲锣鼓 A",
+   "cat": "comic",
+   "mode": "takes",
+   "use": "国风登场、搞笑亮相",
+   "pack": "zimu",
+   "file": "sounds/comic/opera-a.mp3",
+   "dur": 12.624,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.205,
+     "to": 0.685,
+     "lead": 0.018,
+     "peak_db": -5.1,
+     "gain": 0.51
+    },
+    {
+     "from": 0.81,
+     "to": 1.55,
+     "lead": 0.013,
+     "peak_db": -8.1,
+     "gain": 0.714
+    },
+    {
+     "from": 1.795,
+     "to": 12.624,
+     "lead": 0.022,
+     "peak_db": -1.6,
+     "gain": 0.338
+    }
+   ],
+   "source_name": "中式/戏曲.mp3",
+   "spectral_centroid_hz": 3599,
+   "decay_s": 0.17
+  },
+  {
+   "id": "comic/opera-b",
+   "zh": "戏曲锣鼓 B",
+   "cat": "comic",
+   "mode": "takes",
+   "use": "国风登场、搞笑亮相",
+   "pack": "zimu",
+   "file": "sounds/comic/opera-b.mp3",
+   "dur": 38.592,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.145,
+     "to": 0.525,
+     "lead": 0.018,
+     "peak_db": 0.2,
+     "gain": 0.276
+    },
+    {
+     "from": 0.96,
+     "to": 1.44,
+     "lead": 0.014,
+     "peak_db": -0.5,
+     "gain": 0.299
+    },
+    {
+     "from": 1.575,
+     "to": 1.905,
+     "lead": 0.017,
+     "peak_db": -4.3,
+     "gain": 0.461
+    },
+    {
+     "from": 2.025,
+     "to": 6.94,
+     "lead": 0.016,
+     "peak_db": -1.4,
+     "gain": 0.333
+    },
+    {
+     "from": 7.975,
+     "to": 8.835,
+     "lead": 0.019,
+     "peak_db": 1.2,
+     "gain": 0.247
+    },
+    {
+     "from": 9.43,
+     "to": 9.74,
+     "lead": 0.014,
+     "peak_db": -4.3,
+     "gain": 0.464
+    },
+    {
+     "from": 11.145,
+     "to": 11.625,
+     "lead": 0.012,
+     "peak_db": -3.5,
+     "gain": 0.424
+    },
+    {
+     "from": 13.08,
+     "to": 15.08,
+     "lead": 0.011,
+     "peak_db": -4.4,
+     "gain": 0.468
+    },
+    {
+     "from": 15.72,
+     "to": 20.735,
+     "lead": 0.014,
+     "peak_db": -2.0,
+     "gain": 0.354
+    },
+    {
+     "from": 21.41,
+     "to": 22.84,
+     "lead": 0.015,
+     "peak_db": -7.5,
+     "gain": 0.666
+    },
+    {
+     "from": 22.94,
+     "to": 26.225,
+     "lead": 0.047,
+     "peak_db": -0.8,
+     "gain": 0.309
+    },
+    {
+     "from": 26.6,
+     "to": 29.28,
+     "lead": 0.017,
+     "peak_db": -3.8,
+     "gain": 0.437
+    }
+   ],
+   "source_name": "中式/戏曲2.mp3",
+   "spectral_centroid_hz": 3833,
+   "decay_s": 0.15
+  },
+  {
+   "id": "comic/question-ping",
+   "zh": "游戏问号",
+   "cat": "comic",
+   "mode": "one",
+   "use": "？？问号表情、懵了",
+   "pack": "zimu",
+   "file": "sounds/comic/question-ping.mp3",
+   "dur": 0.34,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0.015,
+     "to": 0.34,
+     "lead": 0.028,
+     "peak_db": -18.0,
+     "gain": 1.0
+    }
+   ],
+   "source_name": "lol问号音效.mp3",
+   "spectral_centroid_hz": 5200,
+   "decay_s": 0.24
+  },
+  {
+   "id": "comic/tongue-out",
+   "zh": "恶搞吐舌头",
+   "cat": "comic",
+   "mode": "one",
+   "use": "调皮、搞怪、自嘲",
+   "pack": "zimu",
+   "file": "sounds/comic/tongue-out.mp3",
+   "dur": 1.149,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.1,
+     "to": 1.149,
+     "lead": 0.058,
+     "peak_db": 0.0,
+     "gain": 0.282
+    }
+   ],
+   "source_name": "恶搞吐舌头.mp3",
+   "spectral_centroid_hz": 1266,
+   "decay_s": 0.06
+  },
+  {
+   "id": "texture/electric-buzz",
+   "zh": "电流声",
+   "cat": "texture",
+   "mode": "one",
+   "use": "通电、故障、危险",
+   "pack": "zimu",
+   "file": "sounds/texture/electric-buzz.mp3",
+   "dur": 1.698,
+   "feel": "低沉·适中",
+   "takes": [
+    {
+     "from": 0.025,
+     "to": 1.698,
+     "lead": 0.028,
+     "peak_db": -15.1,
+     "gain": 0.451
+    }
+   ],
+   "source_name": "电流声.mp3",
+   "spectral_centroid_hz": 5499,
+   "decay_s": 0.43
+  },
+  {
+   "id": "texture/film-projector",
+   "zh": "放映机",
+   "cat": "texture",
+   "mode": "bed",
+   "use": "老电影段、回忆",
+   "pack": "zimu",
+   "file": "sounds/texture/film-projector.mp3",
+   "dur": 19.905,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.18,
+     "to": 19.905,
+     "lead": 0.018,
+     "peak_db": 1.0,
+     "gain": 0.071
+    }
+   ],
+   "source_name": "电影.mp3",
+   "spectral_centroid_hz": 2943,
+   "decay_s": 0.04
+  },
+  {
+   "id": "texture/old-film",
+   "zh": "老电影底噪",
+   "cat": "texture",
+   "mode": "bed",
+   "use": "老电影段、黑白回忆",
+   "pack": "zimu",
+   "file": "sounds/texture/old-film.mp3",
+   "dur": 106.762,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.45,
+     "to": 104.09,
+     "lead": 0.162,
+     "peak_db": 0.9,
+     "gain": 0.071
+    }
+   ],
+   "source_name": "老电影.mp3",
+   "spectral_centroid_hz": 6151,
+   "decay_s": 0.32
+  },
+  {
+   "id": "texture/screen-glitch",
+   "zh": "屏幕故障",
+   "cat": "texture",
+   "mode": "takes",
+   "use": "故障转场、画面出错",
+   "pack": "zimu",
+   "file": "sounds/texture/screen-glitch.mp3",
+   "dur": 9.247,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.62,
+     "to": 2.09,
+     "lead": 0.263,
+     "peak_db": 0.3,
+     "gain": 0.077
+    },
+    {
+     "from": 2.365,
+     "to": 3.47,
+     "lead": 0.042,
+     "peak_db": 0.7,
+     "gain": 0.073
+    },
+    {
+     "from": 4.09,
+     "to": 6.11,
+     "lead": 0.21,
+     "peak_db": 0.6,
+     "gain": 0.074
+    },
+    {
+     "from": 7.04,
+     "to": 8.115,
+     "lead": 0.074,
+     "peak_db": -0.9,
+     "gain": 0.088
+    }
+   ],
+   "source_name": "屏幕故障.mp3",
+   "spectral_centroid_hz": 6648,
+   "decay_s": 0.08
+  },
+  {
+   "id": "texture/tv-static",
+   "zh": "电视雪花",
+   "cat": "texture",
+   "mode": "bed",
+   "use": "切台、信号断了",
+   "pack": "zimu",
+   "file": "sounds/texture/tv-static.wav",
+   "dur": 3.994,
+   "feel": "明亮·拖尾",
+   "takes": [
+    {
+     "from": 0.03,
+     "to": 3.994,
+     "lead": 0.338,
+     "peak_db": 0.7,
+     "gain": 0.073
+    }
+   ],
+   "source_name": "电视雪花点.wav",
+   "spectral_centroid_hz": 16197,
+   "decay_s": 2.76
+  },
+  {
+   "id": "ambience/birds-a",
+   "zh": "鸟叫 A",
+   "cat": "ambience",
+   "mode": "bed",
+   "use": "清晨、户外、轻松",
+   "pack": "zimu",
+   "file": "sounds/ambience/birds-a.mp3",
+   "dur": 14.63,
+   "feel": "中频·干脆",
+   "takes": [
+    {
+     "from": 0.715,
+     "to": 13.55,
+     "lead": 1.535,
+     "peak_db": 0.8,
+     "gain": 0.073
+    }
+   ],
+   "source_name": "鸟叫.mp3",
+   "spectral_centroid_hz": 4276,
+   "decay_s": 0.04
+  },
+  {
+   "id": "ambience/birds-b",
+   "zh": "鸟叫 B",
+   "cat": "ambience",
+   "mode": "bed",
+   "use": "清晨、户外、轻松",
+   "pack": "zimu",
+   "file": "sounds/ambience/birds-b.mp3",
+   "dur": 42.693,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.85,
+     "to": 41.83,
+     "lead": 1.487,
+     "peak_db": -0.5,
+     "gain": 0.084
+    }
+   ],
+   "source_name": "鸟叫2.mp3",
+   "spectral_centroid_hz": 3491,
+   "decay_s": 0.02
+  },
+  {
+   "id": "ambience/leaves-a",
+   "zh": "叶子沙沙 A",
+   "cat": "ambience",
+   "mode": "bed",
+   "use": "户外、自然氛围",
+   "pack": "zimu",
+   "file": "sounds/ambience/leaves-a.mp3",
+   "dur": 43.051,
+   "feel": "明亮·适中",
+   "takes": [
+    {
+     "from": 0.195,
+     "to": 42.75,
+     "lead": 0.468,
+     "peak_db": -3.3,
+     "gain": 0.116
+    }
+   ],
+   "source_name": "叶子.mp3",
+   "spectral_centroid_hz": 8889,
+   "decay_s": 0.25
+  },
+  {
+   "id": "ambience/leaves-b",
+   "zh": "树叶沙沙 B",
+   "cat": "ambience",
+   "mode": "bed",
+   "use": "户外、自然氛围",
+   "pack": "zimu",
+   "file": "sounds/ambience/leaves-b.mp3",
+   "dur": 89.783,
+   "feel": "中频·适中",
+   "takes": [
+    {
+     "from": 0.075,
+     "to": 88.895,
+     "lead": 0.115,
+     "peak_db": -0.3,
+     "gain": 0.082
+    }
+   ],
+   "source_name": "树叶.mp3",
+   "spectral_centroid_hz": 5924,
+   "decay_s": 0.12
+  },
+  {
+   "id": "ambience/splash",
+   "zh": "掉进水里",
+   "cat": "ambience",
+   "mode": "one",
+   "use": "落水、石沉大海、白费",
+   "pack": "zimu",
+   "file": "sounds/ambience/splash.mp3",
+   "dur": 2.0,
+   "feel": "低沉·拖尾",
+   "takes": [
+    {
+     "from": 0,
+     "to": 1.65,
+     "lead": 0.003,
+     "peak_db": 2.3,
+     "gain": 0.061
+    }
+   ],
+   "source_name": "掉到水里.mp3",
+   "spectral_centroid_hz": 4159,
+   "decay_s": 0.56
+  },
+  {
+   "id": "ambience/water-drop",
+   "zh": "水滴",
+   "cat": "ambience",
+   "mode": "one",
+   "use": "安静的一下、一滴一滴",
+   "pack": "zimu",
+   "file": "sounds/ambience/water-drop.mp3",
+   "dur": 2.692,
+   "feel": "低沉·干脆",
+   "takes": [
+    {
+     "from": 0.15,
+     "to": 0.47,
+     "lead": 0.036,
+     "peak_db": -1.2,
+     "gain": 0.091
+    }
+   ],
+   "source_name": "水滴声.mp3",
+   "spectral_centroid_hz": 2184,
+   "decay_s": 0.06
+  }
+ ]
+}

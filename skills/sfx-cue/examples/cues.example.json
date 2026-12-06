@@ -1,0 +1,81 @@
+{
+ "about": "示例：一条 20 秒口播包装的卡点表。t = 画面事件发生的秒数",
+ "cues": [
+  {
+   "t": 0.0,
+   "id": "ui/intro-beep",
+   "note": "第一帧"
+  },
+  {
+   "t": 0.6,
+   "id": "whoosh/anim-trans",
+   "note": "章节卡"
+  },
+  {
+   "t": 1.1,
+   "id": "mech/chalk-scribble",
+   "note": "英文手写"
+  },
+  {
+   "t": 2.4,
+   "id": "paper/slap",
+   "note": "截图落下"
+  },
+  {
+   "t": 3.2,
+   "id": "mech/chalk-line",
+   "note": "荧光笔划重点"
+  },
+  {
+   "t": 4.5,
+   "id": "camera/shutter-digital",
+   "note": "放大镜 1"
+  },
+  {
+   "t": 5.1,
+   "id": "camera/shutter-digital",
+   "note": "放大镜 2（自动换第二声）"
+  },
+  {
+   "t": 6.8,
+   "id": "motion/wheel-spin",
+   "note": "数字滚动"
+  },
+  {
+   "t": 7.4,
+   "id": "money/money-hit",
+   "note": "「月入三万」砸出"
+  },
+  {
+   "t": 9.0,
+   "id": "whoosh/retro-thump-03",
+   "note": "甩镜到下一段"
+  },
+  {
+   "t": 10.2,
+   "id": "ui/pop",
+   "note": "标签 1"
+  },
+  {
+   "t": 12.0,
+   "id": "mech/keyboard",
+   "dur": 1.6,
+   "note": "输入框打字"
+  },
+  {
+   "t": 14.0,
+   "id": "ui/positive-01",
+   "note": "打勾"
+  },
+  {
+   "t": 15.5,
+   "id": "hit/boom-low",
+   "note": "关键判词大字"
+  },
+  {
+   "t": 18.0,
+   "id": "whoosh/deep-whoosh",
+   "note": "结尾转场"
+  }
+ ]
+}
